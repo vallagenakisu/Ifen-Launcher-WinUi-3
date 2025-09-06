@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "IfenLauncher (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "IfenLauncher (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
