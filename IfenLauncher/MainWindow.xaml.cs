@@ -438,7 +438,7 @@ namespace IfenLauncher
             launchers.Add(LauncherJsonGenerator.GetCapitoQR());
 
             // here the ui is initialized with a list 
-            mylist.ItemsSource = launchers;
+            //mylist.ItemsSource = launchers;
 
             ifenResourceLoader.PrintLaunchersInfo(); // print in debug
 

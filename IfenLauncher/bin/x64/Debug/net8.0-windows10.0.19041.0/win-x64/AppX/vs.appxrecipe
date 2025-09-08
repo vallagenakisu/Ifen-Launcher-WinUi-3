@@ -10,7 +10,7 @@
     <PackageArchitecture>x64</PackageArchitecture>
     <PackageIdentityName>ed212bda-9ee0-4901-a35c-a10d5e1e20ea</PackageIdentityName>
     <PackageIdentityPublisher>CN=Book</PackageIdentityPublisher>
-    <IntermediateOutputPath>E:\NewIfenLauncher\IfenLauncher\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\</IntermediateOutputPath>
+    <IntermediateOutputPath>E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\</IntermediateOutputPath>
     <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
     <PackageRegistrationPath>
     </PackageRegistrationPath>
@@ -18,7 +18,7 @@
     <DeployOptionalPackages>false</DeployOptionalPackages>
     <WindowsSdkPath>
     </WindowsSdkPath>
-    <LayoutDir>E:\NewIfenLauncher\IfenLauncher\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\AppX</LayoutDir>
+    <LayoutDir>E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\AppX</LayoutDir>
     <RegisteredManifestChecksum>EAC29B71589C38AAA327B101922BF2C35CD8F5AE72A220AD86E7931D770D3D04</RegisteredManifestChecksum>
     <RegisteredPackageMoniker>ed212bda-9ee0-4901-a35c-a10d5e1e20ea_1.0.0.0_x64__h1g6n2195vyh4</RegisteredPackageMoniker>
     <RegisteredUserModeAppID>ed212bda-9ee0-4901-a35c-a10d5e1e20ea_h1g6n2195vyh4!App</RegisteredUserModeAppID>
@@ -27,280 +27,280 @@
     <RegisteredVersion>1.0.0.0</RegisteredVersion>
   </PropertyGroup>
   <ItemGroup>
-    <AppXManifest Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\AppxManifest.xml">
+    <AppXManifest Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2025-09-04T18:47:36.549</Modified>
+      <Modified>2025-09-08T21:02:38.816</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\resources.pri">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2025-09-04T18:47:34.757</Modified>
+      <Modified>2025-09-08T21:02:37.398</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.runtimeconfig.json">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.runtimeconfig.json">
       <PackagePath>IfenLauncher.runtimeconfig.json</PackagePath>
-      <Modified>2025-09-04T18:47:34.589</Modified>
+      <Modified>2025-09-08T21:02:36.828</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.dll">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.dll">
       <PackagePath>IfenLauncher.dll</PackagePath>
-      <Modified>2025-09-04T18:47:30.270</Modified>
+      <Modified>2025-09-08T21:02:32.475</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\apphost.exe">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\apphost.exe">
       <PackagePath>IfenLauncher.exe</PackagePath>
-      <Modified>2025-09-04T18:47:30.333</Modified>
+      <Modified>2025-09-08T21:02:32.513</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\IFEN Make Room v2.0.swf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\IFEN Make Room v2.0.swf">
       <PackagePath>Assets\IFEN Make Room v2.0.swf</PackagePath>
-      <Modified>2025-06-18T16:08:25.403</Modified>
+      <Modified>2025-09-08T20:52:33.188</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\make_room_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\make_room_logo.png">
       <PackagePath>Assets\make_room_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.310</Modified>
+      <Modified>2025-09-08T20:52:35.372</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\HEG IFEN Discovery.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\HEG IFEN Discovery.bdb2">
       <PackagePath>Assets\Protocols\HEG IFEN Discovery.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.365</Modified>
+      <Modified>2025-09-08T20:52:33.867</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN HEG Protocols\IFEN HEG Atlantis.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN HEG Protocols\IFEN HEG Atlantis.bdb2">
       <PackagePath>Assets\Protocols\IFEN HEG Protocols\IFEN HEG Atlantis.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.365</Modified>
+      <Modified>2025-09-08T20:52:33.893</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN HEG Protocols\IFEN HEG Discovery DE.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN HEG Protocols\IFEN HEG Discovery DE.bdb2">
       <PackagePath>Assets\Protocols\IFEN HEG Protocols\IFEN HEG Discovery DE.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.379</Modified>
+      <Modified>2025-09-08T20:52:33.895</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN HEG Protocols\IFEN HEG Discovery.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN HEG Protocols\IFEN HEG Discovery.bdb2">
       <PackagePath>Assets\Protocols\IFEN HEG Protocols\IFEN HEG Discovery.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.380</Modified>
+      <Modified>2025-09-08T20:52:33.896</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis Single Band SMR.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis Single Band SMR.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis Single Band SMR.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.384</Modified>
+      <Modified>2025-09-08T20:52:33.912</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis Single Band SMR.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis Single Band SMR.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis Single Band SMR.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.384</Modified>
+      <Modified>2025-09-08T20:52:33.912</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.384</Modified>
+      <Modified>2025-09-08T20:52:33.913</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Automatisch Atlantis.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.384</Modified>
+      <Modified>2025-09-08T20:52:33.933</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis Single Band SMR.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis Single Band SMR.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis Single Band SMR.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.384</Modified>
+      <Modified>2025-09-08T20:52:33.976</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis Single Band SMR.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis Single Band SMR.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis Single Band SMR.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.384</Modified>
+      <Modified>2025-09-08T20:52:33.977</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.394</Modified>
+      <Modified>2025-09-08T20:52:33.977</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\SMR Manuell Atlantis.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.394</Modified>
+      <Modified>2025-09-08T20:52:34.015</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta  Automatisch Atlantis Single Band.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta  Automatisch Atlantis Single Band.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta  Automatisch Atlantis Single Band.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.394</Modified>
+      <Modified>2025-09-08T20:52:34.017</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis Test 2.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis Test 2.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis Test 2.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.396</Modified>
+      <Modified>2025-09-08T20:52:34.019</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis Test 2.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis Test 2.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis Test 2.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.396</Modified>
+      <Modified>2025-09-08T20:52:34.021</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis test.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis test.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Automatisch Single Band Atlantis test.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.396</Modified>
+      <Modified>2025-09-08T20:52:34.024</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Atlantis Single Band.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Atlantis Single Band.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Atlantis Single Band.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.396</Modified>
+      <Modified>2025-09-08T20:52:34.025</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis Test 2.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis Test 2.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis Test 2.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.027</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis Test 2.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis Test 2.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis Test 2.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.027</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Atlantis Protokolle Modul 1\Theta Manuell Single Band Atlantis.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.051</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Discovery Single Band Manuell SMR.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Discovery Single Band Manuell SMR.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Discovery Single Band Manuell SMR.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.053</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Discovery Single Band Manuell SMR.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Discovery Single Band Manuell SMR.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Discovery Single Band Manuell SMR.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.053</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Automatisch Discovery.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Automatisch Discovery.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Automatisch Discovery.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.071</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Automatisch Discovery.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Automatisch Discovery.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Automatisch Discovery.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.072</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band Automatisch SMR.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band Automatisch SMR.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band Automatisch SMR.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.074</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band Automatisch SMR.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band Automatisch SMR.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band Automatisch SMR.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.074</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band SMR.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band SMR.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band SMR.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.079</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band SMR.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band SMR.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery Single Band SMR.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.079</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\SMR Manuell Discovery.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.081</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Automatisch Single Band Discovery Test 2.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Automatisch Single Band Discovery Test 2.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Automatisch Single Band Discovery Test 2.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.083</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Automatisch Single Band Discovery Test 2.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Automatisch Single Band Discovery Test 2.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Automatisch Single Band Discovery Test 2.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.401</Modified>
+      <Modified>2025-09-08T20:52:34.096</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Manuell Single Band Discovery Test 2.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Manuell Single Band Discovery Test 2.bdb2">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Manuell Single Band Discovery Test 2.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.413</Modified>
+      <Modified>2025-09-08T20:52:34.099</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Manuell Single Band Discovery Test 2.mqt">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Manuell Single Band Discovery Test 2.mqt">
       <PackagePath>Assets\Protocols\IFEN Modul 1 Protokolle\Discovery Protokolle Modul 1\Theta Manuell Single Band Discovery Test 2.mqt</PackagePath>
-      <Modified>2025-06-18T16:08:26.413</Modified>
+      <Modified>2025-09-08T20:52:34.100</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN Pro-Z %28Surface%29 BrainDx-A.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN Pro-Z %28Surface%29 BrainDx-A.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN Pro-Z %28Surface%29 BrainDx-A.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.413</Modified>
+      <Modified>2025-09-08T20:52:34.106</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN Pro-Z %28Surface%29 qEEG-Pro-A.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN Pro-Z %28Surface%29 qEEG-Pro-A.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN Pro-Z %28Surface%29 qEEG-Pro-A.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.413</Modified>
+      <Modified>2025-09-08T20:52:34.110</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN ProZ %28Surface%29 ANI-A.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN ProZ %28Surface%29 ANI-A.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Atlantis\IFEN ProZ %28Surface%29 ANI-A.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.422</Modified>
+      <Modified>2025-09-08T20:52:34.113</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface + sLORETA%29 BrainDx-D.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface + sLORETA%29 BrainDx-D.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface + sLORETA%29 BrainDx-D.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.427</Modified>
+      <Modified>2025-09-08T20:52:34.120</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface + sLORETA%29 qEEG-Pro-D.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface + sLORETA%29 qEEG-Pro-D.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface + sLORETA%29 qEEG-Pro-D.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.427</Modified>
+      <Modified>2025-09-08T20:52:34.142</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 ANI-D.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 ANI-D.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 ANI-D.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.427</Modified>
+      <Modified>2025-09-08T20:52:34.146</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 BrainDx-D.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 BrainDx-D.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 BrainDx-D.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.427</Modified>
+      <Modified>2025-09-08T20:52:34.148</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 qEEG-Pro-D.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 qEEG-Pro-D.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Discovery\IFEN Pro-Z %28Surface%29 qEEG-Pro-D.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.438</Modified>
+      <Modified>2025-09-08T20:52:34.151</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface + sLORETA%29 BrainDx-F.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface + sLORETA%29 BrainDx-F.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface + sLORETA%29 BrainDx-F.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.439</Modified>
+      <Modified>2025-09-08T20:52:34.153</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface + sLORETA%29 qEEG-Pro-F.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface + sLORETA%29 qEEG-Pro-F.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface + sLORETA%29 qEEG-Pro-F.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.443</Modified>
+      <Modified>2025-09-08T20:52:34.158</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 ANI-F.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 ANI-F.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 ANI-F.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.444</Modified>
+      <Modified>2025-09-08T20:52:34.159</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 BrainDx-F.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 BrainDx-F.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 BrainDx-F.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.447</Modified>
+      <Modified>2025-09-08T20:52:34.161</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 qEEG-Pro-F.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 qEEG-Pro-F.bdb2">
       <PackagePath>Assets\Protocols\IFEN Pro-Z v1_5\Freedom 24D\IFEN Pro-Z %28Surface%29 qEEG-Pro-F.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.447</Modified>
+      <Modified>2025-09-08T20:52:34.162</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN SCP SIM [1.1].bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN SCP SIM [1.1].bdb2">
       <PackagePath>Assets\Protocols\IFEN SCP SIM [1.1].bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.447</Modified>
+      <Modified>2025-09-08T20:52:34.164</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN SCP Transfer SIM [1.1].bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN SCP Transfer SIM [1.1].bdb2">
       <PackagePath>Assets\Protocols\IFEN SCP Transfer SIM [1.1].bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.447</Modified>
+      <Modified>2025-09-08T20:52:34.165</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN SCP Transfer [1.1].bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN SCP Transfer [1.1].bdb2">
       <PackagePath>Assets\Protocols\IFEN SCP Transfer [1.1].bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.447</Modified>
+      <Modified>2025-09-08T20:52:34.168</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\IFEN SCP [1.1].bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\IFEN SCP [1.1].bdb2">
       <PackagePath>Assets\Protocols\IFEN SCP [1.1].bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.454</Modified>
+      <Modified>2025-09-08T20:52:34.169</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\Swingle Clinical Q Atlantis 24\Swingle Clinical Q Atlantis 24.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\Swingle Clinical Q Atlantis 24\Swingle Clinical Q Atlantis 24.bdb2">
       <PackagePath>Assets\Protocols\Swingle Clinical Q Atlantis 24\Swingle Clinical Q Atlantis 24.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.454</Modified>
+      <Modified>2025-09-08T20:52:34.173</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Protocols\Swingle Clinical Q Discovery 24\ClinicalQv1.2.bdb2">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Protocols\Swingle Clinical Q Discovery 24\ClinicalQv1.2.bdb2">
       <PackagePath>Assets\Protocols\Swingle Clinical Q Discovery 24\ClinicalQv1.2.bdb2</PackagePath>
-      <Modified>2025-06-18T16:08:26.458</Modified>
+      <Modified>2025-09-08T20:52:34.177</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\AppPlayer\AppMachine.exe">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\AppPlayer\AppMachine.exe">
       <PackagePath>Assets\AppPlayer\AppMachine.exe</PackagePath>
-      <Modified>2025-06-18T16:08:24.976</Modified>
+      <Modified>2025-09-08T20:52:32.909</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\AppPlayer\Feedback IFEN.zip">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\AppPlayer\Feedback IFEN.zip">
       <PackagePath>Assets\AppPlayer\Feedback IFEN.zip</PackagePath>
-      <Modified>2025-06-18T16:08:24.976</Modified>
+      <Modified>2025-09-08T20:52:32.912</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\AppPlayer\HTML5 BrainBoxes.zip">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\AppPlayer\HTML5 BrainBoxes.zip">
       <PackagePath>Assets\AppPlayer\HTML5 BrainBoxes.zip</PackagePath>
-      <Modified>2025-06-18T16:08:24.976</Modified>
+      <Modified>2025-09-08T20:52:32.914</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\AppPlayer\HTML5 BrainCats.zip">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\AppPlayer\HTML5 BrainCats.zip">
       <PackagePath>Assets\AppPlayer\HTML5 BrainCats.zip</PackagePath>
-      <Modified>2025-06-18T16:08:25.025</Modified>
+      <Modified>2025-09-08T20:52:32.949</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\AppPlayer\HTML5 BrainCell.zip">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\AppPlayer\HTML5 BrainCell.zip">
       <PackagePath>Assets\AppPlayer\HTML5 BrainCell.zip</PackagePath>
-      <Modified>2025-06-18T16:08:25.042</Modified>
+      <Modified>2025-09-08T20:52:32.952</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\AppPlayer\HTML5 BrainFish.zip">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\AppPlayer\HTML5 BrainFish.zip">
       <PackagePath>Assets\AppPlayer\HTML5 BrainFish.zip</PackagePath>
-      <Modified>2025-06-18T16:08:25.089</Modified>
+      <Modified>2025-09-08T20:52:32.976</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\VR\IFEN VR Server.exe">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\VR\IFEN VR Server.exe">
       <PackagePath>Assets\VR\IFEN VR Server.exe</PackagePath>
-      <Modified>2025-06-18T16:08:26.979</Modified>
+      <Modified>2025-09-08T20:52:34.547</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\SensoX\paket.zip">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\SensoX\paket.zip">
       <PackagePath>Assets\SensoX\paket.zip</PackagePath>
-      <Modified>2025-06-18T16:08:26.542</Modified>
+      <Modified>2025-09-08T20:52:34.252</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\SensoX\setup.exe">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\SensoX\setup.exe">
       <PackagePath>Assets\SensoX\setup.exe</PackagePath>
-      <Modified>2025-06-18T16:08:26.552</Modified>
+      <Modified>2025-09-08T20:52:34.263</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\Book\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.19\runtimes\win-x64\lib\net8.0\Microsoft.CSharp.dll">
       <PackagePath>Microsoft.CSharp.dll</PackagePath>
@@ -2438,541 +2438,541 @@
       <PackagePath>Microsoft.Web.WebView2.Core.Projection.dll</PackagePath>
       <Modified>2024-11-10T08:57:50.000</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.deps.json">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.deps.json">
       <PackagePath>IfenLauncher.deps.json</PackagePath>
-      <Modified>2025-09-04T18:47:34.577</Modified>
+      <Modified>2025-09-08T21:02:36.745</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\Book\.nuget\packages\haley.mvvm\6.5.2\contentFiles\any\net6.0-windows7.0\Notes.txt">
       <PackagePath>Notes.txt</PackagePath>
       <Modified>2025-03-22T16:51:54.000</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\android_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\android_logo.png">
       <PackagePath>Assets\android_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.980</Modified>
+      <Modified>2025-09-08T20:52:34.578</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\BrainCell.swf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\BrainCell.swf">
       <PackagePath>Assets\BrainCell.swf</PackagePath>
-      <Modified>2025-06-18T16:08:25.089</Modified>
+      <Modified>2025-09-08T20:52:32.977</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\brain_avatar_icon.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\brain_avatar_icon.png">
       <PackagePath>Assets\brain_avatar_icon.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.980</Modified>
+      <Modified>2025-09-08T20:52:34.578</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\brain_pinball_3d_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\brain_pinball_3d_logo.png">
       <PackagePath>Assets\brain_pinball_3d_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.983</Modified>
+      <Modified>2025-09-08T20:52:34.580</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\btn_buy_capito_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\btn_buy_capito_logo.png">
       <PackagePath>Assets\btn_buy_capito_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.983</Modified>
+      <Modified>2025-09-08T20:52:34.645</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\btn_capito_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\btn_capito_logo.png">
       <PackagePath>Assets\btn_capito_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.983</Modified>
+      <Modified>2025-09-08T20:52:34.648</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\btn_ifen_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\btn_ifen_logo.png">
       <PackagePath>Assets\btn_ifen_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.983</Modified>
+      <Modified>2025-09-08T20:52:34.655</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\btn_ifen_neurofeedback_protocols.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\btn_ifen_neurofeedback_protocols.png">
       <PackagePath>Assets\btn_ifen_neurofeedback_protocols.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.983</Modified>
+      <Modified>2025-09-08T20:52:34.657</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\btn_neurofeedback_partner.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\btn_neurofeedback_partner.png">
       <PackagePath>Assets\btn_neurofeedback_partner.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.983</Modified>
+      <Modified>2025-09-08T20:52:34.675</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\capito_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\capito_logo.png">
       <PackagePath>Assets\capito_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.987</Modified>
+      <Modified>2025-09-08T20:52:34.679</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\capito_logo.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\capito_logo.psd">
       <PackagePath>Assets\capito_logo.psd</PackagePath>
-      <Modified>2025-06-18T16:08:26.988</Modified>
+      <Modified>2025-09-08T20:52:34.699</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\capito_mobile_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\capito_mobile_logo.png">
       <PackagePath>Assets\capito_mobile_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.988</Modified>
+      <Modified>2025-09-08T20:52:34.702</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\capito_mobile_logo_2.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\capito_mobile_logo_2.png">
       <PackagePath>Assets\capito_mobile_logo_2.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.993</Modified>
+      <Modified>2025-09-08T20:52:34.707</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\capito_mobile_logo_3.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\capito_mobile_logo_3.png">
       <PackagePath>Assets\capito_mobile_logo_3.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.994</Modified>
+      <Modified>2025-09-08T20:52:34.709</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\capito_qr_android.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\capito_qr_android.png">
       <PackagePath>Assets\capito_qr_android.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.994</Modified>
+      <Modified>2025-09-08T20:52:34.711</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\capito_qr_ios.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\capito_qr_ios.png">
       <PackagePath>Assets\capito_qr_ios.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.994</Modified>
+      <Modified>2025-09-08T20:52:34.715</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\capito_xpert_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\capito_xpert_logo.png">
       <PackagePath>Assets\capito_xpert_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.995</Modified>
+      <Modified>2025-09-08T20:52:34.717</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\checkerboard_center.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\checkerboard_center.psd">
       <PackagePath>Assets\checkerboard_center.psd</PackagePath>
-      <Modified>2025-06-18T16:08:26.996</Modified>
+      <Modified>2025-09-08T20:52:34.739</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\checkerboard_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\checkerboard_logo.png">
       <PackagePath>Assets\checkerboard_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.996</Modified>
+      <Modified>2025-09-08T20:52:34.740</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\close-icon.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\close-icon.png">
       <PackagePath>Assets\close-icon.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.996</Modified>
+      <Modified>2025-09-08T20:52:34.740</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\dimmer_logo.jpg">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\dimmer_logo.jpg">
       <PackagePath>Assets\dimmer_logo.jpg</PackagePath>
-      <Modified>2025-06-18T16:08:26.996</Modified>
+      <Modified>2025-09-08T20:52:34.767</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\dimmer_logo.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\dimmer_logo.psd">
       <PackagePath>Assets\dimmer_logo.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.025</Modified>
+      <Modified>2025-09-08T20:52:34.776</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\done-icon.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\done-icon.png">
       <PackagePath>Assets\done-icon.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.025</Modified>
+      <Modified>2025-09-08T20:52:34.776</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\edit-icon.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\edit-icon.png">
       <PackagePath>Assets\edit-icon.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.030</Modified>
+      <Modified>2025-09-08T20:52:34.776</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\erp_analyzer.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\erp_analyzer.png">
       <PackagePath>Assets\erp_analyzer.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.030</Modified>
+      <Modified>2025-09-08T20:52:34.784</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\exe\TeamViewer_Host_Setup.exe">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\exe\TeamViewer_Host_Setup.exe">
       <PackagePath>Assets\exe\TeamViewer_Host_Setup.exe</PackagePath>
-      <Modified>2025-06-18T16:08:27.198</Modified>
+      <Modified>2025-09-08T20:52:35.084</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\feedback-icon.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\feedback-icon.png">
       <PackagePath>Assets\feedback-icon.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.198</Modified>
+      <Modified>2025-09-08T20:52:35.093</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\FlashFixIFEN.ocx">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\FlashFixIFEN.ocx">
       <PackagePath>Assets\FlashFixIFEN.ocx</PackagePath>
-      <Modified>2025-06-18T16:08:25.386</Modified>
+      <Modified>2025-09-08T20:52:33.162</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\flash_fix_tool_icon.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\flash_fix_tool_icon.png">
       <PackagePath>Assets\flash_fix_tool_icon.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.198</Modified>
+      <Modified>2025-09-08T20:52:35.121</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\flash_fix_tool_icon.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\flash_fix_tool_icon.psd">
       <PackagePath>Assets\flash_fix_tool_icon.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.214</Modified>
+      <Modified>2025-09-08T20:52:35.140</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\flicker_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\flicker_logo.png">
       <PackagePath>Assets\flicker_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.227</Modified>
+      <Modified>2025-09-08T20:52:35.145</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\flicker_logo.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\flicker_logo.psd">
       <PackagePath>Assets\flicker_logo.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.233</Modified>
+      <Modified>2025-09-08T20:52:35.191</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\free-cap-19_021.jpg">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\free-cap-19_021.jpg">
       <PackagePath>Assets\free-cap-19_021.jpg</PackagePath>
-      <Modified>2025-06-18T16:08:27.243</Modified>
+      <Modified>2025-09-08T20:52:35.239</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\free_cap_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\free_cap_logo.png">
       <PackagePath>Assets\free_cap_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.247</Modified>
+      <Modified>2025-09-08T20:52:35.240</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\green_plus.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\green_plus.png">
       <PackagePath>Assets\green_plus.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.247</Modified>
+      <Modified>2025-09-08T20:52:35.241</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\green_x.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\green_x.png">
       <PackagePath>Assets\green_x.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.247</Modified>
+      <Modified>2025-09-08T20:52:35.241</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\IFEN Quick Support.exe">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\IFEN Quick Support.exe">
       <PackagePath>Assets\IFEN Quick Support.exe</PackagePath>
-      <Modified>2025-06-18T16:08:25.617</Modified>
+      <Modified>2025-09-08T20:52:33.278</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_airgame_logo_trial.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_airgame_logo_trial.png">
       <PackagePath>Assets\ifen_airgame_logo_trial.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.249</Modified>
+      <Modified>2025-09-08T20:52:35.261</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_black.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_black.png">
       <PackagePath>Assets\ifen_black.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.249</Modified>
+      <Modified>2025-09-08T20:52:35.261</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_hillclimb_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_hillclimb_logo.png">
       <PackagePath>Assets\ifen_hillclimb_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.249</Modified>
+      <Modified>2025-09-08T20:52:35.265</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_infinity_games_logo.jpg">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_infinity_games_logo.jpg">
       <PackagePath>Assets\ifen_infinity_games_logo.jpg</PackagePath>
-      <Modified>2025-06-18T16:08:27.249</Modified>
+      <Modified>2025-09-08T20:52:35.266</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_links_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_links_logo.png">
       <PackagePath>Assets\ifen_links_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.256</Modified>
+      <Modified>2025-09-08T20:52:35.275</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_mmp_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_mmp_logo.png">
       <PackagePath>Assets\ifen_mmp_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.262</Modified>
+      <Modified>2025-09-08T20:52:35.277</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_pacman_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_pacman_logo.png">
       <PackagePath>Assets\ifen_pacman_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.262</Modified>
+      <Modified>2025-09-08T20:52:35.278</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_race_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_race_logo.png">
       <PackagePath>Assets\ifen_race_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.262</Modified>
+      <Modified>2025-09-08T20:52:35.280</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_roads_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_roads_logo.png">
       <PackagePath>Assets\ifen_roads_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.269</Modified>
+      <Modified>2025-09-08T20:52:35.297</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_skyfly_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_skyfly_logo.png">
       <PackagePath>Assets\ifen_skyfly_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.272</Modified>
+      <Modified>2025-09-08T20:52:35.299</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_xwing_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_xwing_logo.png">
       <PackagePath>Assets\ifen_xwing_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.278</Modified>
+      <Modified>2025-09-08T20:52:35.299</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_xwing_logo.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_xwing_logo.psd">
       <PackagePath>Assets\ifen_xwing_logo.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.294</Modified>
+      <Modified>2025-09-08T20:52:35.312</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_yogamaster_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_yogamaster_logo.png">
       <PackagePath>Assets\ifen_yogamaster_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.306</Modified>
+      <Modified>2025-09-08T20:52:35.338</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_youtube_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_youtube_logo.png">
       <PackagePath>Assets\ifen_youtube_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.310</Modified>
+      <Modified>2025-09-08T20:52:35.339</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ifen_youtube_logo.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ifen_youtube_logo.psd">
       <PackagePath>Assets\ifen_youtube_logo.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.310</Modified>
+      <Modified>2025-09-08T20:52:35.340</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\ios_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\ios_logo.png">
       <PackagePath>Assets\ios_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.310</Modified>
+      <Modified>2025-09-08T20:52:35.341</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\LockScreenLogo.scale-200.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\LockScreenLogo.scale-200.png">
       <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
-      <Modified>2025-08-23T08:26:04.324</Modified>
+      <Modified>2025-09-08T20:52:33.279</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Logos Horizontal.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Logos Horizontal.psd">
       <PackagePath>Assets\Logos Horizontal.psd</PackagePath>
-      <Modified>2025-06-18T16:08:25.622</Modified>
+      <Modified>2025-09-08T20:52:33.282</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Logos.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Logos.psd">
       <PackagePath>Assets\Logos.psd</PackagePath>
-      <Modified>2025-06-18T16:08:25.622</Modified>
+      <Modified>2025-09-08T20:52:33.285</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Advanced-Dimmer-Manual-DE.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Advanced-Dimmer-Manual-DE.pdf">
       <PackagePath>Assets\Manuals\Advanced-Dimmer-Manual-DE.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.622</Modified>
+      <Modified>2025-09-08T20:52:33.293</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Advanced-Dimmer-Manual-EN.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Advanced-Dimmer-Manual-EN.pdf">
       <PackagePath>Assets\Manuals\Advanced-Dimmer-Manual-EN.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.622</Modified>
+      <Modified>2025-09-08T20:52:33.295</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Advanced-Dimmer-Manual-ES.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Advanced-Dimmer-Manual-ES.pdf">
       <PackagePath>Assets\Manuals\Advanced-Dimmer-Manual-ES.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.622</Modified>
+      <Modified>2025-09-08T20:52:33.297</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Advanced-Dimmer-Manual-RO.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Advanced-Dimmer-Manual-RO.pdf">
       <PackagePath>Assets\Manuals\Advanced-Dimmer-Manual-RO.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.637</Modified>
+      <Modified>2025-09-08T20:52:33.300</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\CAPTIO USER MANUAL BASIC EN.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\CAPTIO USER MANUAL BASIC EN.pdf">
       <PackagePath>Assets\Manuals\CAPTIO USER MANUAL BASIC EN.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.653</Modified>
+      <Modified>2025-09-08T20:52:33.315</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\CAPTIO USER MANUAL DE.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\CAPTIO USER MANUAL DE.pdf">
       <PackagePath>Assets\Manuals\CAPTIO USER MANUAL DE.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.684</Modified>
+      <Modified>2025-09-08T20:52:33.336</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN Vibro-Tactile Feedback Setup DE.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN Vibro-Tactile Feedback Setup DE.pdf">
       <PackagePath>Assets\Manuals\IFEN Vibro-Tactile Feedback Setup DE.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.684</Modified>
+      <Modified>2025-09-08T20:52:33.341</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN Vibro-Tactile Feedback Setup EN.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN Vibro-Tactile Feedback Setup EN.pdf">
       <PackagePath>Assets\Manuals\IFEN Vibro-Tactile Feedback Setup EN.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.684</Modified>
+      <Modified>2025-09-08T20:52:33.347</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN Vibro-Tactile Feedback Setup ES.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN Vibro-Tactile Feedback Setup ES.pdf">
       <PackagePath>Assets\Manuals\IFEN Vibro-Tactile Feedback Setup ES.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.700</Modified>
+      <Modified>2025-09-08T20:52:33.351</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN Vibro-Tactile Feedback Setup RO.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN Vibro-Tactile Feedback Setup RO.pdf">
       <PackagePath>Assets\Manuals\IFEN Vibro-Tactile Feedback Setup RO.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.700</Modified>
+      <Modified>2025-09-08T20:52:33.354</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Flash-Fix-Manual-DE.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Flash-Fix-Manual-DE.pdf">
       <PackagePath>Assets\Manuals\IFEN-Flash-Fix-Manual-DE.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.717</Modified>
+      <Modified>2025-09-08T20:52:33.366</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Flash-Fix-Manual-EN.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Flash-Fix-Manual-EN.pdf">
       <PackagePath>Assets\Manuals\IFEN-Flash-Fix-Manual-EN.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.742</Modified>
+      <Modified>2025-09-08T20:52:33.373</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Flash-Fix-Manual-ES.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Flash-Fix-Manual-ES.pdf">
       <PackagePath>Assets\Manuals\IFEN-Flash-Fix-Manual-ES.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.758</Modified>
+      <Modified>2025-09-08T20:52:33.378</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Flash-Fix-Manual-RO.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Flash-Fix-Manual-RO.pdf">
       <PackagePath>Assets\Manuals\IFEN-Flash-Fix-Manual-RO.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.772</Modified>
+      <Modified>2025-09-08T20:52:33.384</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Flicker-Manual-DE.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Flicker-Manual-DE.pdf">
       <PackagePath>Assets\Manuals\IFEN-Flicker-Manual-DE.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.795</Modified>
+      <Modified>2025-09-08T20:52:33.392</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Flicker-Manual-EN.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Flicker-Manual-EN.pdf">
       <PackagePath>Assets\Manuals\IFEN-Flicker-Manual-EN.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.812</Modified>
+      <Modified>2025-09-08T20:52:33.396</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Flicker-Manual-ES.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Flicker-Manual-ES.pdf">
       <PackagePath>Assets\Manuals\IFEN-Flicker-Manual-ES.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.812</Modified>
+      <Modified>2025-09-08T20:52:33.401</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Flicker-Manual-RO.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Flicker-Manual-RO.pdf">
       <PackagePath>Assets\Manuals\IFEN-Flicker-Manual-RO.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.812</Modified>
+      <Modified>2025-09-08T20:52:33.404</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Pinball-Manual-English.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Pinball-Manual-English.pdf">
       <PackagePath>Assets\Manuals\IFEN-Pinball-Manual-English.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.873</Modified>
+      <Modified>2025-09-08T20:52:33.457</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\IFEN-Pinball-Manual-German.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\IFEN-Pinball-Manual-German.pdf">
       <PackagePath>Assets\Manuals\IFEN-Pinball-Manual-German.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.905</Modified>
+      <Modified>2025-09-08T20:52:33.487</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Manual  Free-Cap - 3.21 DE.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Manual  Free-Cap - 3.21 DE.pdf">
       <PackagePath>Assets\Manuals\Manual  Free-Cap - 3.21 DE.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.929</Modified>
+      <Modified>2025-09-08T20:52:33.491</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Manual  Free-Cap - 3.21 EN.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Manual  Free-Cap - 3.21 EN.pdf">
       <PackagePath>Assets\Manuals\Manual  Free-Cap - 3.21 EN.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.934</Modified>
+      <Modified>2025-09-08T20:52:33.494</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\SensoX-Manual-German.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\SensoX-Manual-German.pdf">
       <PackagePath>Assets\Manuals\SensoX-Manual-German.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.936</Modified>
+      <Modified>2025-09-08T20:52:33.503</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Swingle Assessment Manual DE.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Swingle Assessment Manual DE.pdf">
       <PackagePath>Assets\Manuals\Swingle Assessment Manual DE.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:25.991</Modified>
+      <Modified>2025-09-08T20:52:33.519</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Swingle Assessment Manual EN.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Swingle Assessment Manual EN.pdf">
       <PackagePath>Assets\Manuals\Swingle Assessment Manual EN.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:26.107</Modified>
+      <Modified>2025-09-08T20:52:33.579</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Swingle Report Generator Manual DE.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Swingle Report Generator Manual DE.pdf">
       <PackagePath>Assets\Manuals\Swingle Report Generator Manual DE.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:26.111</Modified>
+      <Modified>2025-09-08T20:52:33.583</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Manuals\Swingle Report Generator Manual EN.pdf">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Manuals\Swingle Report Generator Manual EN.pdf">
       <PackagePath>Assets\Manuals\Swingle Report Generator Manual EN.pdf</PackagePath>
-      <Modified>2025-06-18T16:08:26.114</Modified>
+      <Modified>2025-09-08T20:52:33.590</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\neurofeedback_academy_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\neurofeedback_academy_logo.png">
       <PackagePath>Assets\neurofeedback_academy_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.310</Modified>
+      <Modified>2025-09-08T20:52:35.374</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\next_icon.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\next_icon.png">
       <PackagePath>Assets\next_icon.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.310</Modified>
+      <Modified>2025-09-08T20:52:35.374</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\nfp_shop.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\nfp_shop.png">
       <PackagePath>Assets\nfp_shop.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.317</Modified>
+      <Modified>2025-09-08T20:52:35.375</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\nfp_shop.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\nfp_shop.psd">
       <PackagePath>Assets\nfp_shop.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.318</Modified>
+      <Modified>2025-09-08T20:52:35.394</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\brain_pinball_icon %281%29.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\brain_pinball_icon %281%29.png">
       <PackagePath>Assets\Others\brain_pinball_icon %281%29.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.127</Modified>
+      <Modified>2025-09-08T20:52:33.599</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\brain_pinball_icon %282%29.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\brain_pinball_icon %282%29.png">
       <PackagePath>Assets\Others\brain_pinball_icon %282%29.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.127</Modified>
+      <Modified>2025-09-08T20:52:33.620</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\brain_pinball_icon %283%29.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\brain_pinball_icon %283%29.png">
       <PackagePath>Assets\Others\brain_pinball_icon %283%29.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.127</Modified>
+      <Modified>2025-09-08T20:52:33.622</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\brain_pinball_icon %284%29.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\brain_pinball_icon %284%29.png">
       <PackagePath>Assets\Others\brain_pinball_icon %284%29.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.136</Modified>
+      <Modified>2025-09-08T20:52:33.622</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\brain_pinball_icon %285%29 - Copy.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\brain_pinball_icon %285%29 - Copy.png">
       <PackagePath>Assets\Others\brain_pinball_icon %285%29 - Copy.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.136</Modified>
+      <Modified>2025-09-08T20:52:33.629</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\brain_pinball_icon %285%29.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\brain_pinball_icon %285%29.png">
       <PackagePath>Assets\Others\brain_pinball_icon %285%29.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.136</Modified>
+      <Modified>2025-09-08T20:52:33.645</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\brain_pinball_icon %286%29.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\brain_pinball_icon %286%29.png">
       <PackagePath>Assets\Others\brain_pinball_icon %286%29.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.139</Modified>
+      <Modified>2025-09-08T20:52:33.645</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\brain_pinball_icon %287%29.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\brain_pinball_icon %287%29.png">
       <PackagePath>Assets\Others\brain_pinball_icon %287%29.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.139</Modified>
+      <Modified>2025-09-08T20:52:33.645</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\btn_free_cap.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\btn_free_cap.png">
       <PackagePath>Assets\Others\btn_free_cap.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.140</Modified>
+      <Modified>2025-09-08T20:52:33.646</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\btn_pro_z_protocols.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\btn_pro_z_protocols.png">
       <PackagePath>Assets\Others\btn_pro_z_protocols.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.140</Modified>
+      <Modified>2025-09-08T20:52:33.679</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\capito_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\capito_logo.png">
       <PackagePath>Assets\Others\capito_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.140</Modified>
+      <Modified>2025-09-08T20:52:33.681</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\cover.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\cover.png">
       <PackagePath>Assets\Others\cover.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.144</Modified>
+      <Modified>2025-09-08T20:52:33.689</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\free cap.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\free cap.psd">
       <PackagePath>Assets\Others\free cap.psd</PackagePath>
-      <Modified>2025-06-18T16:08:26.237</Modified>
+      <Modified>2025-09-08T20:52:33.708</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\free_cap.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\free_cap.png">
       <PackagePath>Assets\Others\free_cap.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.253</Modified>
+      <Modified>2025-09-08T20:52:33.724</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\icon_1024.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\icon_1024.png">
       <PackagePath>Assets\Others\icon_1024.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.256</Modified>
+      <Modified>2025-09-08T20:52:33.728</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\icon_128.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\icon_128.png">
       <PackagePath>Assets\Others\icon_128.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.256</Modified>
+      <Modified>2025-09-08T20:52:33.729</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\icon_16.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\icon_16.png">
       <PackagePath>Assets\Others\icon_16.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.256</Modified>
+      <Modified>2025-09-08T20:52:33.729</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\icon_256.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\icon_256.png">
       <PackagePath>Assets\Others\icon_256.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.262</Modified>
+      <Modified>2025-09-08T20:52:33.752</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\icon_32.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\icon_32.png">
       <PackagePath>Assets\Others\icon_32.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.262</Modified>
+      <Modified>2025-09-08T20:52:33.760</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\icon_48.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\icon_48.png">
       <PackagePath>Assets\Others\icon_48.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.262</Modified>
+      <Modified>2025-09-08T20:52:33.762</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\icon_512.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\icon_512.png">
       <PackagePath>Assets\Others\icon_512.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.262</Modified>
+      <Modified>2025-09-08T20:52:33.765</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\ifen_neuroscience_logo.ico">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\ifen_neuroscience_logo.ico">
       <PackagePath>Assets\Others\ifen_neuroscience_logo.ico</PackagePath>
-      <Modified>2025-06-18T16:08:26.262</Modified>
+      <Modified>2025-09-08T20:52:33.801</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\ifen_neuroscience_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\ifen_neuroscience_logo.png">
       <PackagePath>Assets\Others\ifen_neuroscience_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.262</Modified>
+      <Modified>2025-09-08T20:52:33.806</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\ifen_neuroscience_logo_vr.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\ifen_neuroscience_logo_vr.png">
       <PackagePath>Assets\Others\ifen_neuroscience_logo_vr.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.317</Modified>
+      <Modified>2025-09-08T20:52:33.811</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\ifen_neuroscience_logo_vr.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\ifen_neuroscience_logo_vr.psd">
       <PackagePath>Assets\Others\ifen_neuroscience_logo_vr.psd</PackagePath>
-      <Modified>2025-06-18T16:08:26.348</Modified>
+      <Modified>2025-09-08T20:52:33.834</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\pinball.ico">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\pinball.ico">
       <PackagePath>Assets\Others\pinball.ico</PackagePath>
-      <Modified>2025-06-18T16:08:26.364</Modified>
+      <Modified>2025-09-08T20:52:33.865</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Others\Untitled-2 - Copy.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Others\Untitled-2 - Copy.png">
       <PackagePath>Assets\Others\Untitled-2 - Copy.png</PackagePath>
-      <Modified>2025-06-18T16:08:26.125</Modified>
+      <Modified>2025-09-08T20:52:33.594</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\red_x.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\red_x.png">
       <PackagePath>Assets\red_x.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.318</Modified>
+      <Modified>2025-09-08T20:52:35.394</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Scripts\server-fix.bat">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Scripts\server-fix.bat">
       <PackagePath>Assets\Scripts\server-fix.bat</PackagePath>
-      <Modified>2025-06-18T16:08:26.458</Modified>
+      <Modified>2025-09-08T20:52:34.178</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\senso-x_7.jpg">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\senso-x_7.jpg">
       <PackagePath>Assets\senso-x_7.jpg</PackagePath>
-      <Modified>2025-06-18T16:08:27.318</Modified>
+      <Modified>2025-09-08T20:52:35.395</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\SplashScreen.scale-200.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\SplashScreen.scale-200.png">
       <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
-      <Modified>2025-08-23T08:26:04.324</Modified>
+      <Modified>2025-09-08T20:52:34.264</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Square150x150Logo.scale-200.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Square150x150Logo.scale-200.png">
       <PackagePath>Assets\Square150x150Logo.scale-200.png</PackagePath>
-      <Modified>2025-08-23T08:26:04.327</Modified>
+      <Modified>2025-09-08T20:52:34.265</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Square44x44Logo.scale-200.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Square44x44Logo.scale-200.png">
       <PackagePath>Assets\Square44x44Logo.scale-200.png</PackagePath>
-      <Modified>2025-08-23T08:26:04.327</Modified>
+      <Modified>2025-09-08T20:52:34.265</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
       <PackagePath>Assets\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
-      <Modified>2025-08-23T08:26:04.329</Modified>
+      <Modified>2025-09-08T20:52:34.266</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\StoreLogo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\StoreLogo.png">
       <PackagePath>Assets\StoreLogo.png</PackagePath>
-      <Modified>2025-08-23T08:26:04.330</Modified>
+      <Modified>2025-09-08T20:52:34.267</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\swingle_assessment_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\swingle_assessment_logo.png">
       <PackagePath>Assets\swingle_assessment_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.322</Modified>
+      <Modified>2025-09-08T20:52:35.396</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\swingle_assessment_logo.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\swingle_assessment_logo.psd">
       <PackagePath>Assets\swingle_assessment_logo.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.327</Modified>
+      <Modified>2025-09-08T20:52:35.434</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\teamviewer-logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\teamviewer-logo.png">
       <PackagePath>Assets\teamviewer-logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.327</Modified>
+      <Modified>2025-09-08T20:52:35.435</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\utilities_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\utilities_logo.png">
       <PackagePath>Assets\utilities_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.327</Modified>
+      <Modified>2025-09-08T20:52:35.436</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\utilities_logo.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\utilities_logo.psd">
       <PackagePath>Assets\utilities_logo.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.342</Modified>
+      <Modified>2025-09-08T20:52:35.451</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\vibro_tactile_logo.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\vibro_tactile_logo.png">
       <PackagePath>Assets\vibro_tactile_logo.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.357</Modified>
+      <Modified>2025-09-08T20:52:35.463</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\vibro_tactile_logo.psd">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\vibro_tactile_logo.psd">
       <PackagePath>Assets\vibro_tactile_logo.psd</PackagePath>
-      <Modified>2025-06-18T16:08:27.467</Modified>
+      <Modified>2025-09-08T20:52:35.549</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\vr_icon.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\vr_icon.png">
       <PackagePath>Assets\vr_icon.png</PackagePath>
-      <Modified>2025-06-18T16:08:27.467</Modified>
+      <Modified>2025-09-08T20:52:35.549</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\Wide310x150Logo.scale-200.png">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\Wide310x150Logo.scale-200.png">
       <PackagePath>Assets\Wide310x150Logo.scale-200.png</PackagePath>
-      <Modified>2025-08-23T08:26:04.332</Modified>
+      <Modified>2025-09-08T20:52:34.578</Modified>
     </AppxPackagedFile>
-    <AppxPackagedFile Include="E:\NewIfenLauncher\IfenLauncher\IfenLauncher\Assets\widevine\manifest.json">
+    <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\widevine\manifest.json">
       <PackagePath>Assets\widevine\manifest.json</PackagePath>
-      <Modified>2025-06-18T16:08:27.467</Modified>
+      <Modified>2025-09-08T20:52:35.553</Modified>
     </AppxPackagedFile>
   </ItemGroup>
   <ItemGroup>

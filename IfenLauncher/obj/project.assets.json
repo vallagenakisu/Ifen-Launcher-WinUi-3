@@ -18155,11 +18155,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\IfenLauncher.csproj",
+      "projectUniqueName": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\IfenLauncher.csproj",
       "projectName": "IfenLauncher",
-      "projectPath": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\IfenLauncher.csproj",
+      "projectPath": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\IfenLauncher.csproj",
       "packagesPath": "C:\\Users\\Book\\.nuget\\packages\\",
-      "outputPath": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\obj\\",
+      "outputPath": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

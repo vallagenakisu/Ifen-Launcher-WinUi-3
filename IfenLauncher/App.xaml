@@ -11,19 +11,6 @@
             <ResourceDictionary.MergedDictionaries>
                 <muxc:XamlControlsResources />
             </ResourceDictionary.MergedDictionaries>
-
-            <DataTemplate x:Key="LauncherJsonItemTemplate">
-                <muxc:ItemsViewItem>
-                    <StackPanel Orientation="Horizontal" Margin="8">
-                        <Image Source="{Binding logo}" Width="64" Height="64" Margin="0,0,12,0"/>
-                        <StackPanel>
-                            <TextBlock Text="{Binding name}" FontWeight="Bold" FontSize="18"/>
-                            <TextBlock Text="{Binding description}" FontSize="14" TextWrapping="Wrap"/>
-                            <Button Content="{Binding buttonText}" Margin="0,8,0,0"/>
-                        </StackPanel>
-                    </StackPanel>
-                </muxc:ItemsViewItem>
-            </DataTemplate>
         </ResourceDictionary>
     </Application.Resources>
 </Application>

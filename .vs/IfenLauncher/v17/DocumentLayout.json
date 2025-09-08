@@ -1,69 +1,65 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\NewIfenLauncher\\IfenLauncher\\",
+  "WorkspaceRootPath": "E:\\Ifen-Launcher-WinUi-3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\server\\ifenvrserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\server\\ifenvrserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\ifenlauncher.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\ifenlauncher.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\installer\\sensoxinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\installer\\sensoxinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\installer\\capitoinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\installer\\capitoinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\copier\\protocolsfoldercopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\copier\\protocolsfoldercopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\copier\\appplayercopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\copier\\appplayercopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\gameloader\\launcherjsongenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\gameloader\\launcherjsongenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\copier\\flashfixcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\copier\\flashfixcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\utils\\manualpathmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\utils\\manualpathmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\flashfilehandler\\makeroomcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\flashfilehandler\\makeroomcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\gameloader\\launcherjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\gameloader\\launcherjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\newifenlauncher\\ifenlauncher\\ifenlauncher\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\installer\\capitoinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\installer\\capitoinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\ifenlauncher.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\ifenlauncher.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\installer\\sensoxinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\installer\\sensoxinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\copier\\protocolsfoldercopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\copier\\protocolsfoldercopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\copier\\appplayercopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\copier\\appplayercopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\gameloader\\launcherjsongenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\gameloader\\launcherjsongenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\copier\\flashfixcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\copier\\flashfixcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\utils\\manualpathmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\utils\\manualpathmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\flashfilehandler\\makeroomcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\flashfilehandler\\makeroomcopy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\gameloader\\launcherjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\gameloader\\launcherjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -74,7 +70,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 286,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Bookmark",
@@ -82,86 +78,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "CapitoInstaller.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Installer\\CapitoInstaller.cs",
-              "RelativeDocumentMoniker": "IfenLauncher\\Installer\\CapitoInstaller.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Installer\\CapitoInstaller.cs",
-              "RelativeToolTip": "IfenLauncher\\Installer\\CapitoInstaller.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAuwEIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T18:42:42.533Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "IfenVrServer.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Server\\IfenVrServer.cs",
-              "RelativeDocumentMoniker": "IfenLauncher\\Server\\IfenVrServer.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Server\\IfenVrServer.cs",
-              "RelativeToolTip": "IfenLauncher\\Server\\IfenVrServer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T18:42:13.423Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "App.xaml",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\App.xaml",
-              "RelativeDocumentMoniker": "IfenLauncher\\App.xaml",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\App.xaml",
-              "RelativeToolTip": "IfenLauncher\\App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-04T17:48:37.719Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "SensoxInstaller.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Installer\\SensoxInstaller.cs",
-              "RelativeDocumentMoniker": "IfenLauncher\\Installer\\SensoxInstaller.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Installer\\SensoxInstaller.cs",
-              "RelativeToolTip": "IfenLauncher\\Installer\\SensoxInstaller.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAwwC8AAAAtAAAAAAAAAA==",
+              "Title": "CapitoInstaller.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Installer\\CapitoInstaller.cs",
+              "RelativeDocumentMoniker": "IfenLauncher\\Installer\\CapitoInstaller.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Installer\\CapitoInstaller.cs",
+              "RelativeToolTip": "IfenLauncher\\Installer\\CapitoInstaller.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwv0IAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T18:45:30.371Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IfenLauncher.csproj",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\IfenLauncher.csproj",
-              "RelativeDocumentMoniker": "IfenLauncher\\IfenLauncher.csproj",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\IfenLauncher.csproj",
-              "RelativeToolTip": "IfenLauncher\\IfenLauncher.csproj",
-              "ViewState": "AgIAAHIAAAAAAAAAAAApwIEAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-09-04T18:06:54.199Z",
+              "WhenOpened": "2025-09-04T18:42:42.533Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ProtocolsFolderCopy.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Copier\\ProtocolsFolderCopy.cs",
-              "RelativeDocumentMoniker": "IfenLauncher\\Copier\\ProtocolsFolderCopy.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Copier\\ProtocolsFolderCopy.cs",
-              "RelativeToolTip": "IfenLauncher\\Copier\\ProtocolsFolderCopy.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAkwEUAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T18:36:57.629Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "AppPlayerCopy.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Copier\\AppPlayerCopy.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Copier\\AppPlayerCopy.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\Copier\\AppPlayerCopy.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Copier\\AppPlayerCopy.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Copier\\AppPlayerCopy.cs",
               "RelativeToolTip": "IfenLauncher\\Copier\\AppPlayerCopy.cs",
               "ViewState": "AgIAACwAAAAAAAAAAAAwwDcAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -171,9 +105,9 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "LauncherJsonGenerator.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\GameLoader\\LauncherJsonGenerator.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\GameLoader\\LauncherJsonGenerator.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\GameLoader\\LauncherJsonGenerator.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\GameLoader\\LauncherJsonGenerator.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\GameLoader\\LauncherJsonGenerator.cs",
               "RelativeToolTip": "IfenLauncher\\GameLoader\\LauncherJsonGenerator.cs",
               "ViewState": "AgIAAGkCAAAAAAAAAAAwwH0CAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -181,23 +115,86 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\MainWindow.xaml.cs",
-              "RelativeDocumentMoniker": "IfenLauncher\\MainWindow.xaml.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\MainWindow.xaml.cs",
-              "RelativeToolTip": "IfenLauncher\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAtwCcAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T17:45:18.351Z"
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "IfenLauncher\\MainWindow.xaml",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\MainWindow.xaml",
+              "RelativeToolTip": "IfenLauncher\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-26T15:49:48.151Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 1,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\App.xaml",
+              "RelativeDocumentMoniker": "IfenLauncher\\App.xaml",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\App.xaml",
+              "RelativeToolTip": "IfenLauncher\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-04T17:48:37.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SensoxInstaller.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Installer\\SensoxInstaller.cs",
+              "RelativeDocumentMoniker": "IfenLauncher\\Installer\\SensoxInstaller.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Installer\\SensoxInstaller.cs",
+              "RelativeToolTip": "IfenLauncher\\Installer\\SensoxInstaller.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwC8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:45:30.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "IfenLauncher\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "IfenLauncher\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAKsBAAAAAAAAAAD4v7gBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:45:18.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProtocolsFolderCopy.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Copier\\ProtocolsFolderCopy.cs",
+              "RelativeDocumentMoniker": "IfenLauncher\\Copier\\ProtocolsFolderCopy.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Copier\\ProtocolsFolderCopy.cs",
+              "RelativeToolTip": "IfenLauncher\\Copier\\ProtocolsFolderCopy.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwEUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:36:57.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IfenLauncher.csproj",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\IfenLauncher.csproj",
+              "RelativeDocumentMoniker": "IfenLauncher\\IfenLauncher.csproj",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\IfenLauncher.csproj",
+              "RelativeToolTip": "IfenLauncher\\IfenLauncher.csproj",
+              "ViewState": "AgIAAHIAAAAAAAAAAAApwIEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-04T18:06:54.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "MainWindow.g.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs",
               "RelativeToolTip": "IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\MainWindow.g.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -207,9 +204,9 @@
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "FlashFixCopy.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Copier\\FlashFixCopy.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Copier\\FlashFixCopy.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\Copier\\FlashFixCopy.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Copier\\FlashFixCopy.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Copier\\FlashFixCopy.cs",
               "RelativeToolTip": "IfenLauncher\\Copier\\FlashFixCopy.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -219,9 +216,9 @@
               "$type": "Document",
               "DocumentIndex": 11,
               "Title": "ManualPathManager.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Utils\\ManualPathManager.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Utils\\ManualPathManager.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\Utils\\ManualPathManager.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\Utils\\ManualPathManager.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Utils\\ManualPathManager.cs",
               "RelativeToolTip": "IfenLauncher\\Utils\\ManualPathManager.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -231,9 +228,9 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "App.g.i.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs",
               "RelativeToolTip": "IfenLauncher\\obj\\x64\\Debug\\net8.0-windows10.0.19041.0\\win-x64\\App.g.i.cs",
               "ViewState": "AgIAADEAAAAAAAAAAAAwwEgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -243,9 +240,9 @@
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "MakeRoomCopy.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\FlashFileHandler\\MakeRoomCopy.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\FlashFileHandler\\MakeRoomCopy.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\FlashFileHandler\\MakeRoomCopy.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\FlashFileHandler\\MakeRoomCopy.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\FlashFileHandler\\MakeRoomCopy.cs",
               "RelativeToolTip": "IfenLauncher\\FlashFileHandler\\MakeRoomCopy.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAmwDgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -255,25 +252,13 @@
               "$type": "Document",
               "DocumentIndex": 13,
               "Title": "LauncherJson.cs",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\GameLoader\\LauncherJson.cs",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\GameLoader\\LauncherJson.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\GameLoader\\LauncherJson.cs",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\GameLoader\\LauncherJson.cs",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\GameLoader\\LauncherJson.cs",
               "RelativeToolTip": "IfenLauncher\\GameLoader\\LauncherJson.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-04T17:50:23.936Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "IfenLauncher\\MainWindow.xaml",
-              "ToolTip": "E:\\NewIfenLauncher\\IfenLauncher\\IfenLauncher\\MainWindow.xaml",
-              "RelativeToolTip": "IfenLauncher\\MainWindow.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-26T15:49:48.151Z"
             }
           ]
         }

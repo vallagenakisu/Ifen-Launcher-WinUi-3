@@ -1,1 +1,1 @@
-E:\NewIfenLauncher\IfenLauncher\IfenLauncher\IfenLauncher.csproj;x64
+E:\Ifen-Launcher-WinUi-3\IfenLauncher\IfenLauncher.csproj;x64
