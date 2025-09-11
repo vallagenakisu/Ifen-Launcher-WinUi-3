@@ -18,6 +18,7 @@ using Microsoft.UI.Xaml.Navigation;
 using Newtonsoft.Json;
 using System;
 using System.Collections.Generic;
+using System.Collections.ObjectModel;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
@@ -49,12 +50,25 @@ namespace IfenLauncher
         GameUpdate gameUpdate;
         IfenDmsService ifenDmsService;
         Task backgroundTask;
+        public ObservableCollection<GameItem> GameItems { get; } = new();
 
         public MainWindow()
         {
             KillDuplicateInstances();
             try { System.IO.Directory.SetCurrentDirectory(AppContext.BaseDirectory); } catch { }
             InitializeComponent();
+            AppWindow.Resize(new Windows.Graphics.SizeInt32(1400, 900));
+
+            // Populate placeholder items (empty assets)
+            for (int i = 0; i < 10; i++)
+            {
+                GameItems.Add(new GameItem
+                {
+                    Id = i,
+                    Title = "IFEN Game",
+                    Version = "1.0"
+                });
+            }
             ifenDmsService = new IfenDmsService();
             try
             {
@@ -103,6 +117,10 @@ namespace IfenLauncher
             BuildCurrentPlatformButton();
             //ifenVrServer = new IfenVrServer(OnVrServerResponse);
 
+        }
+        private void Window_Activated(object sender, WindowActivatedEventArgs args)
+        {
+            // Optionally manage window activation visual changes
         }
         private void OnNetworkAvailabilityChanged(object sender, NetworkAvailabilityEventArgs e)
         {
