@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "E:\\Ifen-Launcher-WinUi-3\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\globalresources.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\globalresources.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,8 +15,8 @@
       "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\model\\gameitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\model\\gameitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|e:\\ifen-launcher-winui-3\\ifenlauncher\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1B201C02-D6DF-496E-988D-DB72DE7C0FEE}|IfenLauncher\\IfenLauncher.csproj|solutionrelative:ifenlauncher\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,39 +34,52 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GameItem.cs",
-              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Model\\GameItem.cs",
-              "RelativeDocumentMoniker": "IfenLauncher\\Model\\GameItem.cs",
-              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\Model\\GameItem.cs",
-              "RelativeToolTip": "IfenLauncher\\Model\\GameItem.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-11T08:06:52.339Z",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\App.xaml",
+              "RelativeDocumentMoniker": "IfenLauncher\\App.xaml",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\App.xaml",
+              "RelativeToolTip": "IfenLauncher\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-11T08:57:21.184Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "GlobalResources.xaml",
+              "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\GlobalResources.xaml",
+              "RelativeDocumentMoniker": "IfenLauncher\\GlobalResources.xaml",
+              "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\GlobalResources.xaml",
+              "RelativeToolTip": "IfenLauncher\\GlobalResources.xaml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAD0AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-11T08:56:00.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "IfenLauncher\\MainWindow.xaml.cs",
               "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\MainWindow.xaml.cs",
               "RelativeToolTip": "IfenLauncher\\MainWindow.xaml.cs",
-              "ViewState": "AgIAADIAAAAAAAAAAAAAwC8AAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAwwDoAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-10T18:11:49.67Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\MainWindow.xaml",
               "RelativeDocumentMoniker": "IfenLauncher\\MainWindow.xaml",
               "ToolTip": "E:\\Ifen-Launcher-WinUi-3\\IfenLauncher\\MainWindow.xaml",
               "RelativeToolTip": "IfenLauncher\\MainWindow.xaml",
-              "ViewState": "AgIAAIQAAAAAAAAAAAD4v5IAAABNAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANIAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-09-10T17:37:07.251Z",
               "EditorCaption": ""

@@ -226,57 +226,61 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
         
         private void InitTypeTables()
         {
-            _typeNameTable = new string[24];
+            _typeNameTable = new string[26];
             _typeNameTable[0] = "Microsoft.UI.Xaml.Controls.XamlControlsResources";
             _typeNameTable[1] = "Microsoft.UI.Xaml.ResourceDictionary";
             _typeNameTable[2] = "Object";
             _typeNameTable[3] = "Boolean";
-            _typeNameTable[4] = "Microsoft.UI.Xaml.Media.MicaBackdrop";
-            _typeNameTable[5] = "Microsoft.UI.Xaml.Media.SystemBackdrop";
-            _typeNameTable[6] = "Microsoft.UI.Composition.SystemBackdrops.MicaKind";
-            _typeNameTable[7] = "System.Enum";
-            _typeNameTable[8] = "System.ValueType";
-            _typeNameTable[9] = "Microsoft.UI.Xaml.Controls.Primitives.ToggleButton";
-            _typeNameTable[10] = "Microsoft.UI.Xaml.Controls.RadioButtons";
-            _typeNameTable[11] = "Microsoft.UI.Xaml.Controls.Control";
-            _typeNameTable[12] = "System.Collections.Generic.IList`1<Object>";
-            _typeNameTable[13] = "Int32";
-            _typeNameTable[14] = "Microsoft.UI.Xaml.DataTemplate";
-            _typeNameTable[15] = "IfenLauncher.MainWindow";
-            _typeNameTable[16] = "Microsoft.UI.Xaml.Window";
-            _typeNameTable[17] = "System.Collections.ObjectModel.ObservableCollection`1<IfenLauncher.GameItem>";
-            _typeNameTable[18] = "System.Collections.ObjectModel.Collection`1<IfenLauncher.GameItem>";
-            _typeNameTable[19] = "IfenLauncher.GameItem";
-            _typeNameTable[20] = "String";
-            _typeNameTable[21] = "Microsoft.UI.Xaml.Controls.TreeViewNode";
-            _typeNameTable[22] = "Microsoft.UI.Xaml.DependencyObject";
-            _typeNameTable[23] = "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>";
+            _typeNameTable[4] = "Windows.UI.Color";
+            _typeNameTable[5] = "System.ValueType";
+            _typeNameTable[6] = "Byte";
+            _typeNameTable[7] = "Microsoft.UI.Xaml.Media.MicaBackdrop";
+            _typeNameTable[8] = "Microsoft.UI.Xaml.Media.SystemBackdrop";
+            _typeNameTable[9] = "Microsoft.UI.Composition.SystemBackdrops.MicaKind";
+            _typeNameTable[10] = "System.Enum";
+            _typeNameTable[11] = "Microsoft.UI.Xaml.Controls.Primitives.ToggleButton";
+            _typeNameTable[12] = "Microsoft.UI.Xaml.Controls.RadioButtons";
+            _typeNameTable[13] = "Microsoft.UI.Xaml.Controls.Control";
+            _typeNameTable[14] = "System.Collections.Generic.IList`1<Object>";
+            _typeNameTable[15] = "Int32";
+            _typeNameTable[16] = "Microsoft.UI.Xaml.DataTemplate";
+            _typeNameTable[17] = "IfenLauncher.MainWindow";
+            _typeNameTable[18] = "Microsoft.UI.Xaml.Window";
+            _typeNameTable[19] = "System.Collections.ObjectModel.ObservableCollection`1<IfenLauncher.GameItem>";
+            _typeNameTable[20] = "System.Collections.ObjectModel.Collection`1<IfenLauncher.GameItem>";
+            _typeNameTable[21] = "IfenLauncher.GameItem";
+            _typeNameTable[22] = "String";
+            _typeNameTable[23] = "Microsoft.UI.Xaml.Controls.TreeViewNode";
+            _typeNameTable[24] = "Microsoft.UI.Xaml.DependencyObject";
+            _typeNameTable[25] = "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>";
 
-            _typeTable = new global::System.Type[24];
+            _typeTable = new global::System.Type[26];
             _typeTable[0] = typeof(global::Microsoft.UI.Xaml.Controls.XamlControlsResources);
             _typeTable[1] = typeof(global::Microsoft.UI.Xaml.ResourceDictionary);
             _typeTable[2] = typeof(global::System.Object);
             _typeTable[3] = typeof(global::System.Boolean);
-            _typeTable[4] = typeof(global::Microsoft.UI.Xaml.Media.MicaBackdrop);
-            _typeTable[5] = typeof(global::Microsoft.UI.Xaml.Media.SystemBackdrop);
-            _typeTable[6] = typeof(global::Microsoft.UI.Composition.SystemBackdrops.MicaKind);
-            _typeTable[7] = typeof(global::System.Enum);
-            _typeTable[8] = typeof(global::System.ValueType);
-            _typeTable[9] = typeof(global::Microsoft.UI.Xaml.Controls.Primitives.ToggleButton);
-            _typeTable[10] = typeof(global::Microsoft.UI.Xaml.Controls.RadioButtons);
-            _typeTable[11] = typeof(global::Microsoft.UI.Xaml.Controls.Control);
-            _typeTable[12] = typeof(global::System.Collections.Generic.IList<global::System.Object>);
-            _typeTable[13] = typeof(global::System.Int32);
-            _typeTable[14] = typeof(global::Microsoft.UI.Xaml.DataTemplate);
-            _typeTable[15] = typeof(global::IfenLauncher.MainWindow);
-            _typeTable[16] = typeof(global::Microsoft.UI.Xaml.Window);
-            _typeTable[17] = typeof(global::System.Collections.ObjectModel.ObservableCollection<global::IfenLauncher.GameItem>);
-            _typeTable[18] = typeof(global::System.Collections.ObjectModel.Collection<global::IfenLauncher.GameItem>);
-            _typeTable[19] = typeof(global::IfenLauncher.GameItem);
-            _typeTable[20] = typeof(global::System.String);
-            _typeTable[21] = typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode);
-            _typeTable[22] = typeof(global::Microsoft.UI.Xaml.DependencyObject);
-            _typeTable[23] = typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>);
+            _typeTable[4] = typeof(global::Windows.UI.Color);
+            _typeTable[5] = typeof(global::System.ValueType);
+            _typeTable[6] = typeof(global::System.Byte);
+            _typeTable[7] = typeof(global::Microsoft.UI.Xaml.Media.MicaBackdrop);
+            _typeTable[8] = typeof(global::Microsoft.UI.Xaml.Media.SystemBackdrop);
+            _typeTable[9] = typeof(global::Microsoft.UI.Composition.SystemBackdrops.MicaKind);
+            _typeTable[10] = typeof(global::System.Enum);
+            _typeTable[11] = typeof(global::Microsoft.UI.Xaml.Controls.Primitives.ToggleButton);
+            _typeTable[12] = typeof(global::Microsoft.UI.Xaml.Controls.RadioButtons);
+            _typeTable[13] = typeof(global::Microsoft.UI.Xaml.Controls.Control);
+            _typeTable[14] = typeof(global::System.Collections.Generic.IList<global::System.Object>);
+            _typeTable[15] = typeof(global::System.Int32);
+            _typeTable[16] = typeof(global::Microsoft.UI.Xaml.DataTemplate);
+            _typeTable[17] = typeof(global::IfenLauncher.MainWindow);
+            _typeTable[18] = typeof(global::Microsoft.UI.Xaml.Window);
+            _typeTable[19] = typeof(global::System.Collections.ObjectModel.ObservableCollection<global::IfenLauncher.GameItem>);
+            _typeTable[20] = typeof(global::System.Collections.ObjectModel.Collection<global::IfenLauncher.GameItem>);
+            _typeTable[21] = typeof(global::IfenLauncher.GameItem);
+            _typeTable[22] = typeof(global::System.String);
+            _typeTable[23] = typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode);
+            _typeTable[24] = typeof(global::Microsoft.UI.Xaml.DependencyObject);
+            _typeTable[25] = typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>);
         }
 
         private int LookupTypeIndexByName(string typeName)
@@ -312,26 +316,28 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
         }
 
         private object Activate_0_XamlControlsResources() { return new global::Microsoft.UI.Xaml.Controls.XamlControlsResources(); }
-        private object Activate_4_MicaBackdrop() { return new global::Microsoft.UI.Xaml.Media.MicaBackdrop(); }
-        private object Activate_10_RadioButtons() { return new global::Microsoft.UI.Xaml.Controls.RadioButtons(); }
-        private object Activate_15_MainWindow() { return new global::IfenLauncher.MainWindow(); }
-        private object Activate_17_ObservableCollection() { return new global::System.Collections.ObjectModel.ObservableCollection<global::IfenLauncher.GameItem>(); }
-        private object Activate_18_Collection() { return new global::System.Collections.ObjectModel.Collection<global::IfenLauncher.GameItem>(); }
-        private object Activate_19_GameItem() { return new global::IfenLauncher.GameItem(); }
-        private object Activate_21_TreeViewNode() { return new global::Microsoft.UI.Xaml.Controls.TreeViewNode(); }
+        private object Activate_7_MicaBackdrop() { return new global::Microsoft.UI.Xaml.Media.MicaBackdrop(); }
+        private object Activate_12_RadioButtons() { return new global::Microsoft.UI.Xaml.Controls.RadioButtons(); }
+        private object Activate_17_MainWindow() { return new global::IfenLauncher.MainWindow(); }
+        private object Activate_19_ObservableCollection() { return new global::System.Collections.ObjectModel.ObservableCollection<global::IfenLauncher.GameItem>(); }
+        private object Activate_20_Collection() { return new global::System.Collections.ObjectModel.Collection<global::IfenLauncher.GameItem>(); }
+        private object Activate_21_GameItem() { return new global::IfenLauncher.GameItem(); }
+        private object Activate_23_TreeViewNode() { return new global::Microsoft.UI.Xaml.Controls.TreeViewNode(); }
         private void StaticInitializer_0_XamlControlsResources() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.XamlControlsResources).TypeHandle);
-        private void StaticInitializer_4_MicaBackdrop() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Media.MicaBackdrop).TypeHandle);
-        private void StaticInitializer_6_MicaKind() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Composition.SystemBackdrops.MicaKind).TypeHandle);
-        private void StaticInitializer_7_Enum() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Enum).TypeHandle);
-        private void StaticInitializer_8_ValueType() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.ValueType).TypeHandle);
-        private void StaticInitializer_10_RadioButtons() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.RadioButtons).TypeHandle);
-        private void StaticInitializer_12_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::System.Object>).TypeHandle);
-        private void StaticInitializer_15_MainWindow() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::IfenLauncher.MainWindow).TypeHandle);
-        private void StaticInitializer_17_ObservableCollection() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.ObjectModel.ObservableCollection<global::IfenLauncher.GameItem>).TypeHandle);
-        private void StaticInitializer_18_Collection() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.ObjectModel.Collection<global::IfenLauncher.GameItem>).TypeHandle);
-        private void StaticInitializer_19_GameItem() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::IfenLauncher.GameItem).TypeHandle);
-        private void StaticInitializer_21_TreeViewNode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode).TypeHandle);
-        private void StaticInitializer_23_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>).TypeHandle);
+        private void StaticInitializer_4_Color() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Windows.UI.Color).TypeHandle);
+        private void StaticInitializer_5_ValueType() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.ValueType).TypeHandle);
+        private void StaticInitializer_6_Byte() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Byte).TypeHandle);
+        private void StaticInitializer_7_MicaBackdrop() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Media.MicaBackdrop).TypeHandle);
+        private void StaticInitializer_9_MicaKind() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Composition.SystemBackdrops.MicaKind).TypeHandle);
+        private void StaticInitializer_10_Enum() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Enum).TypeHandle);
+        private void StaticInitializer_12_RadioButtons() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.RadioButtons).TypeHandle);
+        private void StaticInitializer_14_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::System.Object>).TypeHandle);
+        private void StaticInitializer_17_MainWindow() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::IfenLauncher.MainWindow).TypeHandle);
+        private void StaticInitializer_19_ObservableCollection() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.ObjectModel.ObservableCollection<global::IfenLauncher.GameItem>).TypeHandle);
+        private void StaticInitializer_20_Collection() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.ObjectModel.Collection<global::IfenLauncher.GameItem>).TypeHandle);
+        private void StaticInitializer_21_GameItem() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::IfenLauncher.GameItem).TypeHandle);
+        private void StaticInitializer_23_TreeViewNode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode).TypeHandle);
+        private void StaticInitializer_25_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>).TypeHandle);
         private void MapAdd_0_XamlControlsResources(object instance, object key, object item)
         {
             var collection = (global::System.Collections.Generic.IDictionary<global::System.Object, global::System.Object>)instance;
@@ -339,25 +345,25 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
             var newItem = (global::System.Object)item;
             collection.Add(newKey, newItem);
         }
-        private void VectorAdd_12_IList(object instance, object item)
+        private void VectorAdd_14_IList(object instance, object item)
         {
             var collection = (global::System.Collections.Generic.ICollection<global::System.Object>)instance;
             var newItem = (global::System.Object)item;
             collection.Add(newItem);
         }
-        private void VectorAdd_17_ObservableCollection(object instance, object item)
+        private void VectorAdd_19_ObservableCollection(object instance, object item)
         {
             var collection = (global::System.Collections.Generic.ICollection<global::IfenLauncher.GameItem>)instance;
             var newItem = (global::IfenLauncher.GameItem)item;
             collection.Add(newItem);
         }
-        private void VectorAdd_18_Collection(object instance, object item)
+        private void VectorAdd_20_Collection(object instance, object item)
         {
             var collection = (global::System.Collections.Generic.ICollection<global::IfenLauncher.GameItem>)instance;
             var newItem = (global::IfenLauncher.GameItem)item;
             collection.Add(newItem);
         }
-        private void VectorAdd_23_IList(object instance, object item)
+        private void VectorAdd_25_IList(object instance, object item)
         {
             var collection = (global::System.Collections.Generic.ICollection<global::Microsoft.UI.Xaml.Controls.TreeViewNode>)instance;
             var newItem = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)item;
@@ -395,46 +401,63 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 4:   //  Microsoft.UI.Xaml.Media.MicaBackdrop
+            case 4:   //  Windows.UI.Color
+                userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("System.ValueType"));
+                userType.StaticInitializer = StaticInitializer_4_Color;
+                userType.AddMemberName("A");
+                userType.AddMemberName("R");
+                userType.AddMemberName("G");
+                userType.AddMemberName("B");
+                xamlType = userType;
+                break;
+
+            case 5:   //  System.ValueType
+                userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Object"));
+                userType.StaticInitializer = StaticInitializer_5_ValueType;
+                xamlType = userType;
+                break;
+
+            case 6:   //  Byte
+                userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("System.ValueType"));
+                userType.StaticInitializer = StaticInitializer_6_Byte;
+                userType.SetIsReturnTypeStub();
+                xamlType = userType;
+                break;
+
+            case 7:   //  Microsoft.UI.Xaml.Media.MicaBackdrop
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Media.SystemBackdrop"));
-                userType.Activator = Activate_4_MicaBackdrop;
-                userType.StaticInitializer = StaticInitializer_4_MicaBackdrop;
+                userType.Activator = Activate_7_MicaBackdrop;
+                userType.StaticInitializer = StaticInitializer_7_MicaBackdrop;
                 userType.AddMemberName("Kind");
                 xamlType = userType;
                 break;
 
-            case 5:   //  Microsoft.UI.Xaml.Media.SystemBackdrop
+            case 8:   //  Microsoft.UI.Xaml.Media.SystemBackdrop
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 6:   //  Microsoft.UI.Composition.SystemBackdrops.MicaKind
+            case 9:   //  Microsoft.UI.Composition.SystemBackdrops.MicaKind
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("System.Enum"));
-                userType.StaticInitializer = StaticInitializer_6_MicaKind;
+                userType.StaticInitializer = StaticInitializer_9_MicaKind;
                 userType.AddEnumValue("Base", global::Microsoft.UI.Composition.SystemBackdrops.MicaKind.Base);
                 userType.AddEnumValue("BaseAlt", global::Microsoft.UI.Composition.SystemBackdrops.MicaKind.BaseAlt);
                 xamlType = userType;
                 break;
 
-            case 7:   //  System.Enum
+            case 10:   //  System.Enum
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("System.ValueType"));
-                userType.StaticInitializer = StaticInitializer_7_Enum;
+                userType.StaticInitializer = StaticInitializer_10_Enum;
                 xamlType = userType;
                 break;
 
-            case 8:   //  System.ValueType
-                userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Object"));
-                userType.StaticInitializer = StaticInitializer_8_ValueType;
-                xamlType = userType;
-                break;
-
-            case 9:   //  Microsoft.UI.Xaml.Controls.Primitives.ToggleButton
+            case 11:   //  Microsoft.UI.Xaml.Controls.Primitives.ToggleButton
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 10:   //  Microsoft.UI.Xaml.Controls.RadioButtons
+            case 12:   //  Microsoft.UI.Xaml.Controls.RadioButtons
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Control"));
-                userType.Activator = Activate_10_RadioButtons;
-                userType.StaticInitializer = StaticInitializer_10_RadioButtons;
+                userType.Activator = Activate_12_RadioButtons;
+                userType.StaticInitializer = StaticInitializer_12_RadioButtons;
                 userType.SetContentPropertyName("Microsoft.UI.Xaml.Controls.RadioButtons.Items");
                 userType.AddMemberName("Items");
                 userType.AddMemberName("SelectedIndex");
@@ -447,59 +470,59 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 11:   //  Microsoft.UI.Xaml.Controls.Control
+            case 13:   //  Microsoft.UI.Xaml.Controls.Control
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 12:   //  System.Collections.Generic.IList`1<Object>
+            case 14:   //  System.Collections.Generic.IList`1<Object>
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, null);
-                userType.StaticInitializer = StaticInitializer_12_IList;
-                userType.CollectionAdd = VectorAdd_12_IList;
+                userType.StaticInitializer = StaticInitializer_14_IList;
+                userType.CollectionAdd = VectorAdd_14_IList;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 13:   //  Int32
+            case 15:   //  Int32
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 14:   //  Microsoft.UI.Xaml.DataTemplate
+            case 16:   //  Microsoft.UI.Xaml.DataTemplate
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 15:   //  IfenLauncher.MainWindow
+            case 17:   //  IfenLauncher.MainWindow
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Window"));
-                userType.Activator = Activate_15_MainWindow;
-                userType.StaticInitializer = StaticInitializer_15_MainWindow;
+                userType.Activator = Activate_17_MainWindow;
+                userType.StaticInitializer = StaticInitializer_17_MainWindow;
                 userType.AddMemberName("GameItems");
                 userType.SetIsLocalType();
                 xamlType = userType;
                 break;
 
-            case 16:   //  Microsoft.UI.Xaml.Window
+            case 18:   //  Microsoft.UI.Xaml.Window
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 17:   //  System.Collections.ObjectModel.ObservableCollection`1<IfenLauncher.GameItem>
+            case 19:   //  System.Collections.ObjectModel.ObservableCollection`1<IfenLauncher.GameItem>
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("System.Collections.ObjectModel.Collection`1<IfenLauncher.GameItem>"));
-                userType.StaticInitializer = StaticInitializer_17_ObservableCollection;
-                userType.CollectionAdd = VectorAdd_17_ObservableCollection;
+                userType.StaticInitializer = StaticInitializer_19_ObservableCollection;
+                userType.CollectionAdd = VectorAdd_19_ObservableCollection;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 18:   //  System.Collections.ObjectModel.Collection`1<IfenLauncher.GameItem>
+            case 20:   //  System.Collections.ObjectModel.Collection`1<IfenLauncher.GameItem>
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Object"));
-                userType.Activator = Activate_18_Collection;
-                userType.StaticInitializer = StaticInitializer_18_Collection;
-                userType.CollectionAdd = VectorAdd_18_Collection;
+                userType.Activator = Activate_20_Collection;
+                userType.StaticInitializer = StaticInitializer_20_Collection;
+                userType.CollectionAdd = VectorAdd_20_Collection;
                 xamlType = userType;
                 break;
 
-            case 19:   //  IfenLauncher.GameItem
+            case 21:   //  IfenLauncher.GameItem
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Object"));
-                userType.Activator = Activate_19_GameItem;
-                userType.StaticInitializer = StaticInitializer_19_GameItem;
+                userType.Activator = Activate_21_GameItem;
+                userType.StaticInitializer = StaticInitializer_21_GameItem;
                 userType.AddMemberName("Id");
                 userType.AddMemberName("Title");
                 userType.AddMemberName("Version");
@@ -507,14 +530,14 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 20:   //  String
+            case 22:   //  String
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 21:   //  Microsoft.UI.Xaml.Controls.TreeViewNode
+            case 23:   //  Microsoft.UI.Xaml.Controls.TreeViewNode
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.DependencyObject"));
-                userType.Activator = Activate_21_TreeViewNode;
-                userType.StaticInitializer = StaticInitializer_21_TreeViewNode;
+                userType.Activator = Activate_23_TreeViewNode;
+                userType.StaticInitializer = StaticInitializer_23_TreeViewNode;
                 userType.AddMemberName("Children");
                 userType.AddMemberName("Content");
                 userType.AddMemberName("Depth");
@@ -526,14 +549,14 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 22:   //  Microsoft.UI.Xaml.DependencyObject
+            case 24:   //  Microsoft.UI.Xaml.DependencyObject
                 xamlType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 23:   //  System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>
+            case 25:   //  System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>
                 userType = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType(this, typeName, type, null);
-                userType.StaticInitializer = StaticInitializer_23_IList;
-                userType.CollectionAdd = VectorAdd_23_IList;
+                userType.StaticInitializer = StaticInitializer_25_IList;
+                userType.CollectionAdd = VectorAdd_25_IList;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
@@ -606,172 +629,212 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
             var that = (global::Microsoft.UI.Xaml.Controls.XamlControlsResources)instance;
             that.UseCompactResources = (global::System.Boolean)Value;
         }
-        private object get_1_MicaBackdrop_Kind(object instance)
+        private object get_1_Color_A(object instance)
+        {
+            var that = (global::Windows.UI.Color)instance;
+            return that.A;
+        }
+        private void set_1_Color_A(object instance, object Value)
+        {
+            var that = (global::Windows.UI.Color)instance;
+            that.A = (global::System.Byte)Value;
+        }
+        private object get_2_Color_R(object instance)
+        {
+            var that = (global::Windows.UI.Color)instance;
+            return that.R;
+        }
+        private void set_2_Color_R(object instance, object Value)
+        {
+            var that = (global::Windows.UI.Color)instance;
+            that.R = (global::System.Byte)Value;
+        }
+        private object get_3_Color_G(object instance)
+        {
+            var that = (global::Windows.UI.Color)instance;
+            return that.G;
+        }
+        private void set_3_Color_G(object instance, object Value)
+        {
+            var that = (global::Windows.UI.Color)instance;
+            that.G = (global::System.Byte)Value;
+        }
+        private object get_4_Color_B(object instance)
+        {
+            var that = (global::Windows.UI.Color)instance;
+            return that.B;
+        }
+        private void set_4_Color_B(object instance, object Value)
+        {
+            var that = (global::Windows.UI.Color)instance;
+            that.B = (global::System.Byte)Value;
+        }
+        private object get_5_MicaBackdrop_Kind(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Media.MicaBackdrop)instance;
             return that.Kind;
         }
-        private void set_1_MicaBackdrop_Kind(object instance, object Value)
+        private void set_5_MicaBackdrop_Kind(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Media.MicaBackdrop)instance;
             that.Kind = (global::Microsoft.UI.Composition.SystemBackdrops.MicaKind)Value;
         }
-        private object get_2_RadioButtons_Items(object instance)
+        private object get_6_RadioButtons_Items(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             return that.Items;
         }
-        private object get_3_RadioButtons_SelectedIndex(object instance)
+        private object get_7_RadioButtons_SelectedIndex(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             return that.SelectedIndex;
         }
-        private void set_3_RadioButtons_SelectedIndex(object instance, object Value)
+        private void set_7_RadioButtons_SelectedIndex(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             that.SelectedIndex = (global::System.Int32)Value;
         }
-        private object get_4_RadioButtons_MaxColumns(object instance)
+        private object get_8_RadioButtons_MaxColumns(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             return that.MaxColumns;
         }
-        private void set_4_RadioButtons_MaxColumns(object instance, object Value)
+        private void set_8_RadioButtons_MaxColumns(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             that.MaxColumns = (global::System.Int32)Value;
         }
-        private object get_5_RadioButtons_Header(object instance)
+        private object get_9_RadioButtons_Header(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             return that.Header;
         }
-        private void set_5_RadioButtons_Header(object instance, object Value)
+        private void set_9_RadioButtons_Header(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             that.Header = (global::System.Object)Value;
         }
-        private object get_6_RadioButtons_HeaderTemplate(object instance)
+        private object get_10_RadioButtons_HeaderTemplate(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             return that.HeaderTemplate;
         }
-        private void set_6_RadioButtons_HeaderTemplate(object instance, object Value)
+        private void set_10_RadioButtons_HeaderTemplate(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             that.HeaderTemplate = (global::Microsoft.UI.Xaml.DataTemplate)Value;
         }
-        private object get_7_RadioButtons_ItemTemplate(object instance)
+        private object get_11_RadioButtons_ItemTemplate(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             return that.ItemTemplate;
         }
-        private void set_7_RadioButtons_ItemTemplate(object instance, object Value)
+        private void set_11_RadioButtons_ItemTemplate(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             that.ItemTemplate = (global::System.Object)Value;
         }
-        private object get_8_RadioButtons_ItemsSource(object instance)
+        private object get_12_RadioButtons_ItemsSource(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             return that.ItemsSource;
         }
-        private void set_8_RadioButtons_ItemsSource(object instance, object Value)
+        private void set_12_RadioButtons_ItemsSource(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             that.ItemsSource = (global::System.Object)Value;
         }
-        private object get_9_RadioButtons_SelectedItem(object instance)
+        private object get_13_RadioButtons_SelectedItem(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             return that.SelectedItem;
         }
-        private void set_9_RadioButtons_SelectedItem(object instance, object Value)
+        private void set_13_RadioButtons_SelectedItem(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.RadioButtons)instance;
             that.SelectedItem = (global::System.Object)Value;
         }
-        private object get_10_MainWindow_GameItems(object instance)
+        private object get_14_MainWindow_GameItems(object instance)
         {
             var that = (global::IfenLauncher.MainWindow)instance;
             return that.GameItems;
         }
-        private object get_11_GameItem_Id(object instance)
+        private object get_15_GameItem_Id(object instance)
         {
             var that = (global::IfenLauncher.GameItem)instance;
             return that.Id;
         }
-        private void set_11_GameItem_Id(object instance, object Value)
+        private void set_15_GameItem_Id(object instance, object Value)
         {
             var that = (global::IfenLauncher.GameItem)instance;
             that.Id = (global::System.Int32)Value;
         }
-        private object get_12_GameItem_Title(object instance)
+        private object get_16_GameItem_Title(object instance)
         {
             var that = (global::IfenLauncher.GameItem)instance;
             return that.Title;
         }
-        private void set_12_GameItem_Title(object instance, object Value)
+        private void set_16_GameItem_Title(object instance, object Value)
         {
             var that = (global::IfenLauncher.GameItem)instance;
             that.Title = (global::System.String)Value;
         }
-        private object get_13_GameItem_Version(object instance)
+        private object get_17_GameItem_Version(object instance)
         {
             var that = (global::IfenLauncher.GameItem)instance;
             return that.Version;
         }
-        private void set_13_GameItem_Version(object instance, object Value)
+        private void set_17_GameItem_Version(object instance, object Value)
         {
             var that = (global::IfenLauncher.GameItem)instance;
             that.Version = (global::System.String)Value;
         }
-        private object get_14_TreeViewNode_Children(object instance)
+        private object get_18_TreeViewNode_Children(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Children;
         }
-        private object get_15_TreeViewNode_Content(object instance)
+        private object get_19_TreeViewNode_Content(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Content;
         }
-        private void set_15_TreeViewNode_Content(object instance, object Value)
+        private void set_19_TreeViewNode_Content(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.Content = (global::System.Object)Value;
         }
-        private object get_16_TreeViewNode_Depth(object instance)
+        private object get_20_TreeViewNode_Depth(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Depth;
         }
-        private object get_17_TreeViewNode_HasChildren(object instance)
+        private object get_21_TreeViewNode_HasChildren(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.HasChildren;
         }
-        private object get_18_TreeViewNode_HasUnrealizedChildren(object instance)
+        private object get_22_TreeViewNode_HasUnrealizedChildren(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.HasUnrealizedChildren;
         }
-        private void set_18_TreeViewNode_HasUnrealizedChildren(object instance, object Value)
+        private void set_22_TreeViewNode_HasUnrealizedChildren(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.HasUnrealizedChildren = (global::System.Boolean)Value;
         }
-        private object get_19_TreeViewNode_IsExpanded(object instance)
+        private object get_23_TreeViewNode_IsExpanded(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.IsExpanded;
         }
-        private void set_19_TreeViewNode_IsExpanded(object instance, object Value)
+        private void set_23_TreeViewNode_IsExpanded(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.IsExpanded = (global::System.Boolean)Value;
         }
-        private object get_20_TreeViewNode_Parent(object instance)
+        private object get_24_TreeViewNode_Parent(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Parent;
@@ -791,137 +854,161 @@ namespace IfenLauncher.IfenLauncher_XamlTypeInfo
                 xamlMember.Getter = get_0_XamlControlsResources_UseCompactResources;
                 xamlMember.Setter = set_0_XamlControlsResources_UseCompactResources;
                 break;
+            case "Windows.UI.Color.A":
+                userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Windows.UI.Color");
+                xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "A", "Byte");
+                xamlMember.Getter = get_1_Color_A;
+                xamlMember.Setter = set_1_Color_A;
+                break;
+            case "Windows.UI.Color.R":
+                userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Windows.UI.Color");
+                xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "R", "Byte");
+                xamlMember.Getter = get_2_Color_R;
+                xamlMember.Setter = set_2_Color_R;
+                break;
+            case "Windows.UI.Color.G":
+                userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Windows.UI.Color");
+                xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "G", "Byte");
+                xamlMember.Getter = get_3_Color_G;
+                xamlMember.Setter = set_3_Color_G;
+                break;
+            case "Windows.UI.Color.B":
+                userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Windows.UI.Color");
+                xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "B", "Byte");
+                xamlMember.Getter = get_4_Color_B;
+                xamlMember.Setter = set_4_Color_B;
+                break;
             case "Microsoft.UI.Xaml.Media.MicaBackdrop.Kind":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Media.MicaBackdrop");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Kind", "Microsoft.UI.Composition.SystemBackdrops.MicaKind");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_1_MicaBackdrop_Kind;
-                xamlMember.Setter = set_1_MicaBackdrop_Kind;
+                xamlMember.Getter = get_5_MicaBackdrop_Kind;
+                xamlMember.Setter = set_5_MicaBackdrop_Kind;
                 break;
             case "Microsoft.UI.Xaml.Controls.RadioButtons.Items":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.RadioButtons");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Items", "System.Collections.Generic.IList`1<Object>");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_2_RadioButtons_Items;
+                xamlMember.Getter = get_6_RadioButtons_Items;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.RadioButtons.SelectedIndex":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.RadioButtons");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "SelectedIndex", "Int32");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_3_RadioButtons_SelectedIndex;
-                xamlMember.Setter = set_3_RadioButtons_SelectedIndex;
+                xamlMember.Getter = get_7_RadioButtons_SelectedIndex;
+                xamlMember.Setter = set_7_RadioButtons_SelectedIndex;
                 break;
             case "Microsoft.UI.Xaml.Controls.RadioButtons.MaxColumns":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.RadioButtons");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "MaxColumns", "Int32");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_4_RadioButtons_MaxColumns;
-                xamlMember.Setter = set_4_RadioButtons_MaxColumns;
+                xamlMember.Getter = get_8_RadioButtons_MaxColumns;
+                xamlMember.Setter = set_8_RadioButtons_MaxColumns;
                 break;
             case "Microsoft.UI.Xaml.Controls.RadioButtons.Header":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.RadioButtons");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Header", "Object");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_5_RadioButtons_Header;
-                xamlMember.Setter = set_5_RadioButtons_Header;
+                xamlMember.Getter = get_9_RadioButtons_Header;
+                xamlMember.Setter = set_9_RadioButtons_Header;
                 break;
             case "Microsoft.UI.Xaml.Controls.RadioButtons.HeaderTemplate":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.RadioButtons");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "HeaderTemplate", "Microsoft.UI.Xaml.DataTemplate");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_6_RadioButtons_HeaderTemplate;
-                xamlMember.Setter = set_6_RadioButtons_HeaderTemplate;
+                xamlMember.Getter = get_10_RadioButtons_HeaderTemplate;
+                xamlMember.Setter = set_10_RadioButtons_HeaderTemplate;
                 break;
             case "Microsoft.UI.Xaml.Controls.RadioButtons.ItemTemplate":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.RadioButtons");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "ItemTemplate", "Object");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_7_RadioButtons_ItemTemplate;
-                xamlMember.Setter = set_7_RadioButtons_ItemTemplate;
+                xamlMember.Getter = get_11_RadioButtons_ItemTemplate;
+                xamlMember.Setter = set_11_RadioButtons_ItemTemplate;
                 break;
             case "Microsoft.UI.Xaml.Controls.RadioButtons.ItemsSource":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.RadioButtons");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "ItemsSource", "Object");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_8_RadioButtons_ItemsSource;
-                xamlMember.Setter = set_8_RadioButtons_ItemsSource;
+                xamlMember.Getter = get_12_RadioButtons_ItemsSource;
+                xamlMember.Setter = set_12_RadioButtons_ItemsSource;
                 break;
             case "Microsoft.UI.Xaml.Controls.RadioButtons.SelectedItem":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.RadioButtons");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "SelectedItem", "Object");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_9_RadioButtons_SelectedItem;
-                xamlMember.Setter = set_9_RadioButtons_SelectedItem;
+                xamlMember.Getter = get_13_RadioButtons_SelectedItem;
+                xamlMember.Setter = set_13_RadioButtons_SelectedItem;
                 break;
             case "IfenLauncher.MainWindow.GameItems":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("IfenLauncher.MainWindow");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "GameItems", "System.Collections.ObjectModel.ObservableCollection`1<IfenLauncher.GameItem>");
-                xamlMember.Getter = get_10_MainWindow_GameItems;
+                xamlMember.Getter = get_14_MainWindow_GameItems;
                 xamlMember.SetIsReadOnly();
                 break;
             case "IfenLauncher.GameItem.Id":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("IfenLauncher.GameItem");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Id", "Int32");
-                xamlMember.Getter = get_11_GameItem_Id;
-                xamlMember.Setter = set_11_GameItem_Id;
+                xamlMember.Getter = get_15_GameItem_Id;
+                xamlMember.Setter = set_15_GameItem_Id;
                 break;
             case "IfenLauncher.GameItem.Title":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("IfenLauncher.GameItem");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Title", "String");
-                xamlMember.Getter = get_12_GameItem_Title;
-                xamlMember.Setter = set_12_GameItem_Title;
+                xamlMember.Getter = get_16_GameItem_Title;
+                xamlMember.Setter = set_16_GameItem_Title;
                 break;
             case "IfenLauncher.GameItem.Version":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("IfenLauncher.GameItem");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Version", "String");
-                xamlMember.Getter = get_13_GameItem_Version;
-                xamlMember.Setter = set_13_GameItem_Version;
+                xamlMember.Getter = get_17_GameItem_Version;
+                xamlMember.Setter = set_17_GameItem_Version;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Children":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Children", "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>");
-                xamlMember.Getter = get_14_TreeViewNode_Children;
+                xamlMember.Getter = get_18_TreeViewNode_Children;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Content":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Content", "Object");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_15_TreeViewNode_Content;
-                xamlMember.Setter = set_15_TreeViewNode_Content;
+                xamlMember.Getter = get_19_TreeViewNode_Content;
+                xamlMember.Setter = set_19_TreeViewNode_Content;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Depth":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Depth", "Int32");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_16_TreeViewNode_Depth;
+                xamlMember.Getter = get_20_TreeViewNode_Depth;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.HasChildren":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "HasChildren", "Boolean");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_17_TreeViewNode_HasChildren;
+                xamlMember.Getter = get_21_TreeViewNode_HasChildren;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.HasUnrealizedChildren":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "HasUnrealizedChildren", "Boolean");
-                xamlMember.Getter = get_18_TreeViewNode_HasUnrealizedChildren;
-                xamlMember.Setter = set_18_TreeViewNode_HasUnrealizedChildren;
+                xamlMember.Getter = get_22_TreeViewNode_HasUnrealizedChildren;
+                xamlMember.Setter = set_22_TreeViewNode_HasUnrealizedChildren;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.IsExpanded":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "IsExpanded", "Boolean");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_19_TreeViewNode_IsExpanded;
-                xamlMember.Setter = set_19_TreeViewNode_IsExpanded;
+                xamlMember.Getter = get_23_TreeViewNode_IsExpanded;
+                xamlMember.Setter = set_23_TreeViewNode_IsExpanded;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Parent":
                 userType = (global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::IfenLauncher.IfenLauncher_XamlTypeInfo.XamlMember(this, "Parent", "Microsoft.UI.Xaml.Controls.TreeViewNode");
-                xamlMember.Getter = get_20_TreeViewNode_Parent;
+                xamlMember.Getter = get_24_TreeViewNode_Parent;
                 xamlMember.SetIsReadOnly();
                 break;
             }

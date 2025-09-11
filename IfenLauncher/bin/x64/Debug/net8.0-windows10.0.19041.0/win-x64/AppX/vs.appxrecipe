@@ -30,13 +30,13 @@
     <AppXManifest Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2025-09-11T08:08:26.610</Modified>
+      <Modified>2025-09-11T09:07:32.707</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2025-09-11T08:08:24.455</Modified>
+      <Modified>2025-09-11T09:07:30.865</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.runtimeconfig.json">
       <PackagePath>IfenLauncher.runtimeconfig.json</PackagePath>
@@ -44,11 +44,11 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.dll">
       <PackagePath>IfenLauncher.dll</PackagePath>
-      <Modified>2025-09-11T08:08:21.021</Modified>
+      <Modified>2025-09-11T09:07:29.974</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\apphost.exe">
       <PackagePath>IfenLauncher.exe</PackagePath>
-      <Modified>2025-09-11T08:08:21.183</Modified>
+      <Modified>2025-09-11T09:07:30.090</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\IFEN Make Room v2.0.swf">
       <PackagePath>Assets\IFEN Make Room v2.0.swf</PackagePath>
@@ -2440,7 +2440,7 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.deps.json">
       <PackagePath>IfenLauncher.deps.json</PackagePath>
-      <Modified>2025-09-11T08:08:23.817</Modified>
+      <Modified>2025-09-11T08:51:29.383</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="C:\Users\Book\.nuget\packages\haley.mvvm\6.5.2\contentFiles\any\net6.0-windows7.0\Notes.txt">
       <PackagePath>Notes.txt</PackagePath>

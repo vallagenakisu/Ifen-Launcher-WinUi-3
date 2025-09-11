@@ -83,13 +83,13 @@
 
             <!-- Category Chip -->
             <Style x:Key="CategoryChipStyle" TargetType="ToggleButton">
-                <Setter Property="Padding" Value="14,6"/>
+                <Setter Property="Padding" Value="14,10"/>
                 <Setter Property="Margin" Value="0,8,8,0"/>
                 <Setter Property="FontSize" Value="12.5"/>
                 <Setter Property="Background" Value="{ThemeResource ControlAltFillColorSecondaryBrush}"/>
                 <Setter Property="BorderBrush" Value="{ThemeResource ControlStrokeColorDefaultBrush}"/>
                 <Setter Property="BorderThickness" Value="1"/>
-                <Setter Property="CornerRadius" Value="18"/>
+                <Setter Property="CornerRadius" Value="20"/>
                 <Setter Property="Template">
                     <Setter.Value>
                         <ControlTemplate TargetType="ToggleButton">
@@ -191,6 +191,7 @@
 
         </Grid.Resources>
 
+        <!--Defining Rows-->
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>
             <RowDefinition Height="Auto"/>
@@ -200,7 +201,7 @@
 
         <!-- Header -->
         <Border Grid.Row="0"
-                Background="{ThemeResource LayerFillColorDefaultBrush}"
+                Background="{ThemeResource Brush.White.Ifen}"
                 Padding="28,20,28,12"
                 BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}"
                 BorderThickness="0,0,0,1">
@@ -212,74 +213,77 @@
                     <ColumnDefinition Width="Auto"/>
                 </Grid.ColumnDefinitions>
 
+                <!--Ifen Logo-->
                 <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
-                    <Border Width="42" Height="42"
+                    <Border Width="60" Height="42"
                             CornerRadius="8"
-                            Background="{ThemeResource AccentFillColorDefaultBrush}">
-                        <TextBlock Text="IF"
-                                   FontSize="18"
-                                   FontWeight="Bold"
-                                   HorizontalAlignment="Center"
-                                   VerticalAlignment="Center"
-                                   Foreground="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
+                            Background="Transparent">
+                        <Image Source="/Assets/logo.png" />
                     </Border>
-                    <TextBlock Text="IFEN Launcher"
-                               FontSize="20"
-                               FontWeight="SemiBold"
-                               VerticalAlignment="Center"/>
                 </StackPanel>
 
+                
+                <!--Toggle Button Games and Tools-->
                 <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
-                    <ToggleButton Content="Games" IsChecked="True" Style="{StaticResource SegmentedToggleStyle}"/>
-                    <ToggleButton Content="Tools" Style="{StaticResource SegmentedToggleStyle}"/>
+                    <ToggleButton Height="30" Width="80" Content="Games" IsChecked="True" Background="#1D2939" Foreground="White" Style="{StaticResource SegmentedToggleStyle}"/>
+                    <ToggleButton Content="Tools" Height="30" Width="80" Foreground="Black" Style="{StaticResource SegmentedToggleStyle}"/>
                 </StackPanel>
 
-                <Border Grid.Column="2"
-                        Background="{ThemeResource ControlAltFillColorSecondaryBrush}"
-                        CornerRadius="28"
-                        Padding="14,6"
-                        BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}"
-                        BorderThickness="1"
-                        HorizontalAlignment="Left"
-                        Width="360"
-                        VerticalAlignment="Center">
-                    <TextBox PlaceholderText="Search" BorderThickness="0" Background="Transparent"/>
-                </Border>
-
+        
+                
+                <!--Setting Theme Register Button-->
                 <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
-                    <ToggleButton Content="Light/Dark"/>
-                    <Button Content="Settings"/>
-                    <Button Content="Register" Style="{StaticResource AccentButtonStyle}"/>
+                    <ToggleButton Foreground="Black" Width="100" BorderBrush="#E2E8F0" CornerRadius="15" Content="Light/Dark" />
+                    <Button Content="Settings" Foreground="Black" />
+                    <Button Content="Register" Background="Black"  Foreground="White" Style="{StaticResource AccentButtonStyle}"/>
                 </StackPanel>
+            
             </Grid>
         </Border>
 
         <!-- Tabs -->
-        <RadioButtons Grid.Row="1"
-                      Margin="40,16,40,0"
-                      SelectedIndex="0"
-                      MaxColumns="5">
-            <RadioButton Content="Regular Games (0)"/>
-            <RadioButton Content="Infinity Games"/>
-        </RadioButtons>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Background="White" >
+            <!--Search-->
+            <Border Grid.Column="2"
+                Margin="40,16,0,0"
+                Background="#EEF7FF"
+                CornerRadius="28"
+                Padding="14,6"
+                BorderBrush="Black"
+                BorderThickness="1"
+                HorizontalAlignment="Left"
+                Width="360"
+                VerticalAlignment="Center">
+                <TextBox PlaceholderText="Search"  />
+        </Border>
+            <RadioButtons 
+              Margin="40,16,40,0"
+              SelectedIndex="0"
+              MaxColumns="5">
+                <RadioButton Foreground="Black" Content="Regular Games (0)"/>
+                <RadioButton Foreground="Black" Content="Infinity Games"/>
+            </RadioButtons>
+        </StackPanel>
 
         <!-- Categories -->
         <ScrollViewer Grid.Row="2"
+                      Background="Gray"
                       Margin="40,12,40,0"
                       HorizontalScrollBarVisibility="Disabled"
                       VerticalScrollBarVisibility="Disabled">
             <StackPanel Orientation="Horizontal">
-                <ToggleButton Content="Multimedia" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Content="Category 1" IsChecked="True" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Content="Category 2" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Content="Category 3" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Content="Category 4" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Content="Category 5" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton Height="40" Width="80"  Content="Multimedia" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton Height="40" Width="80" Content="Category 1" IsChecked="True" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton Height="40" Width="80" Content="Category 2" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton Height="40" Width="80" Content="Category 3" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton Height="40" Width="80" Content="Category 4" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton Height="40" Width="80" Content="Category 5" Style="{StaticResource CategoryChipStyle}"/>
             </StackPanel>
         </ScrollViewer>
 
         <!-- Game Grid -->
         <GridView Grid.Row="3"
+                  Background="White"
                   Margin="32,24,32,24"
                   IsItemClickEnabled="True"
                   SelectionMode="None"
@@ -291,6 +295,5 @@
                 </ItemsPanelTemplate>
             </GridView.ItemsPanel>
         </GridView>
-
     </Grid>
 </Window>

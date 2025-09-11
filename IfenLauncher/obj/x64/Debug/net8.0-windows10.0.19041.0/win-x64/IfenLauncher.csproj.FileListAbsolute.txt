@@ -642,3 +642,6 @@ E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\w
 E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\qualifiers.txt.intermediate
 E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\MultipleQualifiersPerDimensionFound.txt
 E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\ProjectArchitectures.txt
+E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\GlobalResources.xbf
+E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\GlobalResources.xaml
+E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\GlobalResources.xbf

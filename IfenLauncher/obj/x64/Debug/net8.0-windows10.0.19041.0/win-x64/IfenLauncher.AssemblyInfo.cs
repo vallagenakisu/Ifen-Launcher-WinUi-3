@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IfenLauncher")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83eee162762caec880971d527af24dd51098dfb7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60259095af66ec84b31af3f911d6e6aa9547a9e5")]
 [assembly: System.Reflection.AssemblyProductAttribute("IfenLauncher")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IfenLauncher")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

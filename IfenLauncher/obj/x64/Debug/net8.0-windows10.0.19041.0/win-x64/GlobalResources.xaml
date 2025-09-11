@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:IfenLauncher">
+    <!-- Non-theme-dependent tokens -->
+    <FontFamily x:Key="Font.App.Primary">Segoe UI Variable Text</FontFamily>
+    <!-- If you added a custom font file in Assets/Fonts/MyFont.ttf -->
+    <!-- <FontFamily x:Key="Font.App.Primary">ms-appx:///Assets/Fonts/MyFont.ttf#My Font Name</FontFamily> -->
+
+    <!-- Font size scale (example) -->
+    <x:Double x:Key="FontSize.Display">28</x:Double>
+    <x:Double x:Key="FontSize.Title">20</x:Double>
+    <x:Double x:Key="FontSize.SubTitle">16</x:Double>
+    <x:Double x:Key="FontSize.Body">14</x:Double>
+    <x:Double x:Key="FontSize.Caption">12</x:Double>
+
+    <!-- Theme-aware resources -->
+    <ResourceDictionary.ThemeDictionaries>
+
+        <ResourceDictionary x:Key="Light">
+            <!-- Base colors -->
+            <Color x:Key="Black.Ifen">#1D2939</Color>
+            <Color x:Key="Light.Gray.Ifen">#CFCFCF</Color>
+            <Color x:Key="White.Ifen">#FFFFFF</Color>
+            <Color x:Key="Border.White.Ifen">#E2E8F0</Color>
+            <Color x:Key="Category.Active.Ifen">#EEF7FF</Color>
+            <Color x:Key="Color.App.Primary">#FF2563EB</Color>
+            <Color x:Key="Color.App.Primary.Container">#FFE2EEFF</Color>
+            <Color x:Key="Color.App.Background">#FFFFFFFF</Color>
+            <Color x:Key="Color.App.Surface">#FFF7F9FC</Color>
+            <Color x:Key="Color.App.Danger">#FFDC2626</Color>
+
+            <!-- Brushes (use ThemeResource when consuming to allow theme switch) -->
+            <SolidColorBrush x:Key="Brush.App.Primary" Color="{StaticResource Color.App.Primary}"/>
+            <SolidColorBrush x:Key="Brush.App.Primary.Container" Color="{StaticResource Color.App.Primary.Container}"/>
+            <SolidColorBrush x:Key="Brush.App.Background" Color="{StaticResource Color.App.Background}"/>
+            <SolidColorBrush x:Key="Brush.App.Surface" Color="{StaticResource Color.App.Surface}"/>
+            <SolidColorBrush x:Key="Brush.App.Danger" Color="{StaticResource Color.App.Danger}"/>
+            <SolidColorBrush x:Key="Brush.App.OnPrimary" Color="#FFFFFFFF"/>
+            <SolidColorBrush x:Key="Brush.App.OnBackground" Color="#FF1B1B1F"/>
+            <SolidColorBrush x:Key="Brush.App.OnSurface" Color="#FF1F1F23"/>
+            <SolidColorBrush x:Key="Brush.White.Ifen" Color="{StaticResource White.Ifen}" />
+        </ResourceDictionary>
+
+        <ResourceDictionary x:Key="Dark">
+            <Color x:Key="White.Ifen">#FFFFFF</Color>
+            <Color x:Key="Color.App.Primary">#FF60A5FA</Color>
+            <Color x:Key="Color.App.Primary.Container">#FF0F3055</Color>
+            <Color x:Key="Color.App.Background">#FF121212</Color>
+            <Color x:Key="Color.App.Surface">#FF1E1E1E</Color>
+            <Color x:Key="Color.App.Danger">#FFF87171</Color>
+
+            <SolidColorBrush x:Key="Brush.App.Primary" Color="{StaticResource Color.App.Primary}"/>
+            <SolidColorBrush x:Key="Brush.App.Primary.Container" Color="{StaticResource Color.App.Primary.Container}"/>
+            <SolidColorBrush x:Key="Brush.App.Background" Color="{StaticResource Color.App.Background}"/>
+            <SolidColorBrush x:Key="Brush.App.Surface" Color="{StaticResource Color.App.Surface}"/>
+            <SolidColorBrush x:Key="Brush.App.Danger" Color="{StaticResource Color.App.Danger}"/>
+            <SolidColorBrush x:Key="Brush.App.OnPrimary" Color="#FF0A0A0A"/>
+            <SolidColorBrush x:Key="Brush.App.OnBackground" Color="#FFEDEDED"/>
+            <SolidColorBrush x:Key="Brush.App.OnSurface" Color="#FFE5E5E5"/>
+            <SolidColorBrush x:Key="Brush.White.Ifen" Color="{StaticResource White.Ifen}" />
+        </ResourceDictionary>
+
+    </ResourceDictionary.ThemeDictionaries>
+</ResourceDictionary>
+

@@ -135,4 +135,12 @@
     <Pack>true</Pack>
   </Content>
 </ItemGroup>
+<ItemGroup>
+  <None Remove="GlobalResources.xaml" />
+</ItemGroup>
+<ItemGroup>
+  <Page Update="GlobalResources.xaml">
+    <Generator>MSBuild:Compile</Generator>
+  </Page>
+</ItemGroup>
 </Project>
