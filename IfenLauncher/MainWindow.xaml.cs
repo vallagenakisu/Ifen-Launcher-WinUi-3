@@ -66,7 +66,8 @@ namespace IfenLauncher
                 {
                     Id = i,
                     Title = "IFEN Game",
-                    Version = "1.0"
+                    Version = "1.0" ,
+                    CoverPath = "ms-appx:///Assets/spiderman.png"
                 });
             }
             ifenDmsService = new IfenDmsService();

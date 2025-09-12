@@ -30,13 +30,13 @@
     <AppXManifest Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\AppxManifest.xml">
       <PackagePath>AppxManifest.xml</PackagePath>
       <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
-      <Modified>2025-09-11T09:07:32.707</Modified>
+      <Modified>2025-09-12T10:02:30.124</Modified>
     </AppXManifest>
   </ItemGroup>
   <ItemGroup>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\resources.pri">
       <PackagePath>resources.pri</PackagePath>
-      <Modified>2025-09-11T09:07:30.865</Modified>
+      <Modified>2025-09-12T10:02:28.788</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.runtimeconfig.json">
       <PackagePath>IfenLauncher.runtimeconfig.json</PackagePath>
@@ -44,11 +44,11 @@
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\bin\x64\Debug\net8.0-windows10.0.19041.0\win-x64\IfenLauncher.dll">
       <PackagePath>IfenLauncher.dll</PackagePath>
-      <Modified>2025-09-11T09:07:29.974</Modified>
+      <Modified>2025-09-12T10:02:27.993</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\obj\x64\Debug\net8.0-windows10.0.19041.0\win-x64\apphost.exe">
       <PackagePath>IfenLauncher.exe</PackagePath>
-      <Modified>2025-09-11T09:07:30.090</Modified>
+      <Modified>2025-09-12T10:02:28.098</Modified>
     </AppxPackagedFile>
     <AppxPackagedFile Include="E:\Ifen-Launcher-WinUi-3\IfenLauncher\Assets\IFEN Make Room v2.0.swf">
       <PackagePath>Assets\IFEN Make Room v2.0.swf</PackagePath>

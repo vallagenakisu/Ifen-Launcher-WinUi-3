@@ -8,12 +8,7 @@
     xmlns:local="using:IfenLauncher"
     mc:Ignorable="d"
     Activated="Window_Activated">
-
-    <Window.SystemBackdrop>
-        <MicaBackdrop />
-    </Window.SystemBackdrop>
-
-    <Grid>
+    <Grid RequestedTheme="Light"  Background="White" >
         <Grid.Resources>
 
             <!-- Segmented Toggle -->
@@ -141,9 +136,9 @@
 
             <!-- Game Card Template -->
             <DataTemplate x:Key="GameCardTemplate" x:DataType="local:GameItem">
-                <Grid Width="230" Height="310">
+                <Grid Width="210" Height="350">
                     <Border CornerRadius="14"
-                            Background="{ThemeResource LayerFillColorDefaultBrush}"
+                            Background="White"
                             BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}"
                             BorderThickness="1">
                         <Grid>
@@ -153,28 +148,33 @@
                             </Grid.RowDefinitions>
 
                             <!-- Placeholder for image -->
-                            <Border Margin="8"
-                                    CornerRadius="10"
+                            <Border Margin="0"
+                                    CornerRadius="15,0,0,0"
                                     Background="{ThemeResource SubtleFillColorSecondaryBrush}"
                                     BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}"
-                                    BorderThickness="1"/>
+                                    BorderThickness="0">
+                                <Image HorizontalAlignment="Center" Source="{x:Bind CoverImage}"
+                                       Stretch="UniformToFill"/>
+                            </Border>
+                            
 
                             <Border Grid.Row="1"
                                     Margin="8"
                                     CornerRadius="10"
-                                    Background="#CC000000"
+                                    Background="Transparent"
                                     Padding="10,10,10,12">
                                 <StackPanel Spacing="6">
                                     <TextBlock Text="{x:Bind Title}"
-                                               Foreground="White"
+                                               Foreground="Black"
                                                FontWeight="SemiBold"
                                                FontSize="14"
                                                TextTrimming="CharacterEllipsis"/>
                                     <TextBlock Text="{x:Bind Version}"
-                                               Foreground="#AAFFFFFF"
+                                               Foreground="Black"
                                                FontSize="11"/>
                                     <StackPanel Orientation="Horizontal" Spacing="8">
                                         <Button Content="Overview"
+                                                Background="Black"
                                                 MinWidth="70"
                                                 Style="{StaticResource AccentButtonStyle}"
                                                 Tag="{x:Bind Id}"/>
@@ -201,7 +201,7 @@
 
         <!-- Header -->
         <Border Grid.Row="0"
-                Background="{ThemeResource Brush.White.Ifen}"
+                Background="White"
                 Padding="28,20,28,12"
                 BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}"
                 BorderThickness="0,0,0,1">
@@ -224,18 +224,34 @@
 
                 
                 <!--Toggle Button Games and Tools-->
-                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
-                    <ToggleButton Height="30" Width="80" Content="Games" IsChecked="True" Background="#1D2939" Foreground="White" Style="{StaticResource SegmentedToggleStyle}"/>
-                    <ToggleButton Content="Tools" Height="30" Width="80" Foreground="Black" Style="{StaticResource SegmentedToggleStyle}"/>
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Spacing="8">
+                    <!--<ToggleButton Height="30" Width="80" Content="Games" IsChecked="True" Background="#1D2939" Foreground="White" Style="{StaticResource SegmentedToggleStyle}"/>-->
+                    <Button CornerRadius="10" Background="Black" Foreground="White">
+                        <StackPanel   Orientation="Horizontal" Spacing="8">
+                            <Image Source="/Assets/Game.png" Width="16" Height="18"/>
+                            <TextBlock Text="Game"/>
+                        </StackPanel>
+                    </Button>
+                    <Button CornerRadius="10" BorderThickness="0" Background="White" Foreground="Black">
+                        <StackPanel   Orientation="Horizontal" Spacing="8">
+                            <Image Source="/Assets/Tools.png" Width="16" Height="18"/>
+                            <TextBlock Text="Tools"/>
+                        </StackPanel>
+                    </Button>
                 </StackPanel>
 
         
                 
                 <!--Setting Theme Register Button-->
-                <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+                <StackPanel Grid.Column="3" Orientation="Horizontal" Spacing="5" VerticalAlignment="Center">
                     <ToggleButton Foreground="Black" Width="100" BorderBrush="#E2E8F0" CornerRadius="15" Content="Light/Dark" />
-                    <Button Content="Settings" Foreground="Black" />
-                    <Button Content="Register" Background="Black"  Foreground="White" Style="{StaticResource AccentButtonStyle}"/>
+                    <Button Padding="0" Height="38" Width="37" BorderThickness="0" >
+                        <Image Source="/Assets/Settings.png" Width="35" Height="35"/>
+                    </Button>
+                    <Button Padding="0" Height="38" Width="37" BorderThickness="0" >
+                        <Image Source="/Assets/Share.png" Width="35" Height="35"/>
+                    </Button>
+                    <Button Content="Register" Width="100" Height="35" CornerRadius="10" Background="Black"  Foreground="White" Style="{StaticResource AccentButtonStyle}"/>
                 </StackPanel>
             
             </Grid>
@@ -249,35 +265,33 @@
                 Background="#EEF7FF"
                 CornerRadius="28"
                 Padding="14,6"
-                BorderBrush="Black"
+                BorderBrush="#8DCFD3"
                 BorderThickness="1"
                 HorizontalAlignment="Left"
                 Width="360"
                 VerticalAlignment="Center">
-                <TextBox PlaceholderText="Search"  />
-        </Border>
-            <RadioButtons 
-              Margin="40,16,40,0"
-              SelectedIndex="0"
-              MaxColumns="5">
-                <RadioButton Foreground="Black" Content="Regular Games (0)"/>
-                <RadioButton Foreground="Black" Content="Infinity Games"/>
-            </RadioButtons>
+                <TextBox Background="Transparent" BorderThickness="0" PlaceholderText="Search"  />
+            </Border>
+            <StackPanel Margin="10,30,0,0" Orientation="Horizontal" Spacing="15" >
+                <TextBlock FontWeight="Bold" TextDecorations="Underline" Text="Regular Games(0)" />
+                <TextBlock Text="Infinity Game" />
+            </StackPanel>
         </StackPanel>
 
         <!-- Categories -->
         <ScrollViewer Grid.Row="2"
-                      Background="Gray"
+                      
+                      Background="White"
                       Margin="40,12,40,0"
                       HorizontalScrollBarVisibility="Disabled"
                       VerticalScrollBarVisibility="Disabled">
             <StackPanel Orientation="Horizontal">
-                <ToggleButton Height="40" Width="80"  Content="Multimedia" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Height="40" Width="80" Content="Category 1" IsChecked="True" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Height="40" Width="80" Content="Category 2" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Height="40" Width="80" Content="Category 3" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Height="40" Width="80" Content="Category 4" Style="{StaticResource CategoryChipStyle}"/>
-                <ToggleButton Height="40" Width="80" Content="Category 5" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton BorderBrush="#CAD5E2" Background="#EEF7FF" Foreground="Black" Height="40" Width="80"  Content="Multimedia" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton BorderBrush="#CAD5E2" Background="#EEF7FF" Foreground="Black" Height="40" Width="80" Content="Category 1" IsChecked="True" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton BorderBrush="#CAD5E2" Background="#EEF7FF" Foreground="Black" Height="40" Width="80" Content="Category 2" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton BorderBrush="#CAD5E2" Background="#EEF7FF" Foreground="Black" Height="40" Width="80" Content="Category 3" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton BorderBrush="#CAD5E2" Background="#EEF7FF" Foreground="Black" Height="40" Width="80" Content="Category 4" Style="{StaticResource CategoryChipStyle}"/>
+                <ToggleButton BorderBrush="#CAD5E2" Background="#EEF7FF" Foreground="Black" Height="40" Width="80" Content="Category 5" Style="{StaticResource CategoryChipStyle}"/>
             </StackPanel>
         </ScrollViewer>
 
@@ -287,6 +301,7 @@
                   Margin="32,24,32,24"
                   IsItemClickEnabled="True"
                   SelectionMode="None"
+                  HorizontalAlignment="Center"
                   ItemsSource="{x:Bind GameItems, Mode=OneWay}"
                   ItemTemplate="{StaticResource GameCardTemplate}">
             <GridView.ItemsPanel>
